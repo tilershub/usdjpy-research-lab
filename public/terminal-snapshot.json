@@ -1,36 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:00:39.261827+00:00",
+  "generated_at": "2026-12-13T13:19:36.336748+00:00",
   "cadence": "Research model, events and positioning refresh every six hours; source series retain their published cadence",
   "sources": {
     "calendar": {
       "provider": "Trading Economics",
       "mode": "unavailable",
-      "fetched_at": "2026-12-13T00:00:40.555937+00:00",
+      "fetched_at": "2026-12-13T13:19:37.546847+00:00",
       "message": "Calendar retrieval failed; check provider access."
     },
     "positioning": {
       "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
       "cadence": "Weekly; positions as of Tuesday, published Friday",
-      "fetched_at": "2026-12-13T00:00:40.915003+00:00",
+      "fetched_at": "2026-12-13T13:19:37.923220+00:00",
       "message": ""
     },
     "policy_expectations": {
       "provider": "Atlanta Fed Market Probability Tracker",
       "cadence": "Business daily, derived from CME 3-month SOFR options",
-      "fetched_at": "2026-12-13T00:00:52.681184+00:00",
+      "fetched_at": "2026-12-13T13:19:55.528909+00:00",
       "message": "Policy expectations unavailable: HTTP Error 404: Not Found"
     },
     "policy_calendar": {
       "provider": "Federal Reserve FOMC meeting calendar",
       "cadence": "Published years ahead; decision days only",
-      "fetched_at": "2026-12-13T00:00:54.734023+00:00",
+      "fetched_at": "2026-12-13T13:19:57.395795+00:00",
       "message": ""
     },
     "news": {
       "provider": "Central bank press releases (Bank of Japan, Federal Reserve, European Central Bank)",
       "cadence": "Continuous; official primary sources",
-      "fetched_at": "2026-12-13T00:00:53.432771+00:00",
+      "fetched_at": "2026-12-13T13:19:56.369398+00:00",
       "message": ""
     }
   },
@@ -67,19 +67,19 @@
       "base": "BTC",
       "quote": "USD",
       "asset_class": "Crypto",
-      "price": 47626.91015625,
-      "live_price": 47626.91015625,
-      "live_price_at": "2026-12-13T00:00:00+00:00",
+      "price": 47741.55859375,
+      "live_price": 47740.78125,
+      "live_price_at": "2026-12-13T13:00:00+00:00",
       "price_basis": "Composite",
       "price_note": "Yahoo Finance BTC-USD composite; individual exchange prices can differ.",
       "decimals": 2,
-      "score": -63.3,
-      "bias": "Bullish",
-      "confidence": "High",
+      "score": -77.1,
+      "bias": "Bearish",
+      "confidence": "Moderate",
       "probabilities": {
-        "Bullish": 0.5175,
-        "Range/neutral": 0.1833,
-        "Bearish": 0.2993
+        "Bullish": 0.3347,
+        "Range/neutral": 0.1967,
+        "Bearish": 0.4686
       },
       "sample_size": 120,
       "quality": {
@@ -92,11 +92,11 @@
       "market": {
         "yield_spread": -4.93,
         "macro_label": "US 10Y nominal yield",
-        "volatility": 0.7979967645522901,
+        "volatility": 0.7982303600561603,
         "regime": "High volatility",
         "support20": 43018.3359375,
-        "resistance20": 61210.984375,
-        "atr20": 1654.549218750001,
+        "resistance20": 60494.7109375,
+        "atr20": 1657.8279296875007,
         "driver": "Nasdaq risk proxy"
       },
       "model": {
@@ -105,23 +105,23 @@
         "audit": [
           {
             "name": "Trend",
-            "contribution": -32.47999999146834
+            "contribution": -32.47999999214682
           },
           {
             "name": "Momentum",
-            "contribution": -25.75262815692426
+            "contribution": -25.752250653800576
           },
           {
             "name": "RSI",
-            "contribution": -8.26971737252088
+            "contribution": -8.194938793726475
           },
           {
             "name": "Cross-asset driver",
-            "contribution": 7.248925294614889
+            "contribution": -6.6598399398181325
           },
           {
             "name": "Rate differential",
-            "contribution": -3.9323839544132984
+            "contribution": -3.9026054701231536
           },
           {
             "name": "Rate impulse",
@@ -134,13 +134,6 @@
         ]
       },
       "history": [
-        {
-          "date": "2026-08-15T00:00:00",
-          "close": 63024.3203125,
-          "ema_fast": 63827.990921718534,
-          "ema_slow": 64356.37756318283,
-          "score": -31.027929629677757
-        },
         {
           "date": "2026-08-16T00:00:00",
           "close": 62818.65234375,
@@ -968,11 +961,18 @@
           "score": -63.70697202889067
         },
         {
+          "date": "2026-12-12T00:00:00",
+          "close": 47602.0625,
+          "ema_fast": 53034.2433134985,
+          "ema_slow": 61828.23306988576,
+          "score": -63.358847690052784
+        },
+        {
           "date": "2026-12-13T00:00:00",
-          "close": 47626.91015625,
-          "ema_fast": 53036.60975695088,
-          "ema_slow": 61829.207487777916,
-          "score": -63.34415667781285
+          "close": 47741.55859375,
+          "ema_fast": 52530.17810209387,
+          "ema_slow": 61275.81446297848,
+          "score": -77.14798734671612
         }
       ],
       "events": {
@@ -1058,7 +1058,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-13T00:00:40.915003+00:00",
+        "fetched_at": "2026-12-13T13:19:37.923220+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -1068,20 +1068,20 @@
           "Directional accuracy is not a CFD strategy return after broker costs."
         ],
         "walk_forward": {
-          "OOS directional accuracy": 0.49272486772486773,
-          "OOS observations": 1512.0
+          "OOS directional accuracy": 0.49239920687376076,
+          "OOS observations": 1513.0
         },
         "horizons": [
           {
             "Horizon": "1D",
-            "OOS observations": 1709,
-            "Evaluation windows": 2051,
-            "Coverage": 0.833252072159922,
+            "OOS observations": 1710,
+            "Evaluation windows": 2052,
+            "Coverage": 0.8333333333333334,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.4897600936220012,
-            "MA accuracy": 0.49151550614394385,
-            "Majority baseline": 0.4967817437097718,
-            "Lift vs baseline": -0.0070216500877706145
+            "Model accuracy": 0.48947368421052634,
+            "MA accuracy": 0.49122807017543857,
+            "Majority baseline": 0.49707602339181284,
+            "Lift vs baseline": -0.007602339181286499
           },
           {
             "Horizon": "5D",
@@ -2104,7 +2104,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-13T00:00:40.915003+00:00",
+        "fetched_at": "2026-12-13T13:19:37.923220+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -2165,20 +2165,20 @@
       "price_basis": "Spot",
       "price_note": "Yahoo Finance end-of-day market price",
       "decimals": 5,
-      "score": -53.8,
+      "score": -52.8,
       "bias": "Bearish",
       "confidence": "Low",
       "probabilities": {
-        "Bullish": 0.3693,
-        "Range/neutral": 0.2257,
-        "Bearish": 0.405
+        "Bullish": 0.3775,
+        "Range/neutral": 0.227,
+        "Bearish": 0.3954
       },
       "sample_size": 120,
       "quality": {
         "grade": "C",
         "completeness": 0.75,
-        "last_price": "2026-12-12T00:00:00",
-        "price_age_days": 1,
+        "last_price": "2026-12-13T00:00:00",
+        "price_age_days": 0,
         "stale_inputs": [
           "base yield"
         ]
@@ -2203,7 +2203,7 @@
           },
           {
             "name": "Cross-asset driver",
-            "contribution": -16.845888849172916
+            "contribution": -15.79084937469648
           },
           {
             "name": "Momentum",
@@ -3059,14 +3059,14 @@
           "close": 0.6492701172828674,
           "ema_fast": 0.6654278007429523,
           "ema_slow": 0.6791751870828776,
-          "score": -56.58958242014875
+          "score": -55.73787004992495
         },
         {
-          "date": "2026-12-12T00:00:00",
+          "date": "2026-12-13T00:00:00",
           "close": 0.6526136994361877,
           "ema_fast": 0.664207410142308,
           "ema_slow": 0.6781335601163407,
-          "score": -53.83721392405484
+          "score": -52.782174449578406
         }
       ],
       "events": {
@@ -3152,7 +3152,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-13T00:00:40.915003+00:00",
+        "fetched_at": "2026-12-13T13:19:37.923220+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -3225,8 +3225,8 @@
       "quality": {
         "grade": "C",
         "completeness": 0.75,
-        "last_price": "2026-12-12T00:00:00",
-        "price_age_days": 1,
+        "last_price": "2026-12-13T00:00:00",
+        "price_age_days": 0,
         "stale_inputs": [
           "base yield"
         ]
@@ -4110,7 +4110,7 @@
           "score": -53.01406493337341
         },
         {
-          "date": "2026-12-12T00:00:00",
+          "date": "2026-12-13T00:00:00",
           "close": 0.5385029911994934,
           "ema_fast": 0.544546955369782,
           "ema_slow": 0.5536983764680486,
@@ -4200,7 +4200,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-13T00:00:40.915003+00:00",
+        "fetched_at": "2026-12-13T13:19:37.923220+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -5248,7 +5248,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-13T00:00:40.915003+00:00",
+        "fetched_at": "2026-12-13T13:19:37.923220+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -5321,8 +5321,8 @@
       "quality": {
         "grade": "C",
         "completeness": 0.75,
-        "last_price": "2026-12-12T00:00:00",
-        "price_age_days": 1,
+        "last_price": "2026-12-13T00:00:00",
+        "price_age_days": 0,
         "stale_inputs": [
           "quote yield"
         ]
@@ -6206,7 +6206,7 @@
           "score": 27.311564742880922
         },
         {
-          "date": "2026-12-12T00:00:00",
+          "date": "2026-12-13T00:00:00",
           "close": 0.862500011920929,
           "ema_fast": 0.8471551476952487,
           "ema_slow": 0.836754079716836,
@@ -6296,7 +6296,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-13T00:00:40.915003+00:00",
+        "fetched_at": "2026-12-13T13:19:37.923220+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -7344,7 +7344,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-13T00:00:40.915003+00:00",
+        "fetched_at": "2026-12-13T13:19:37.923220+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -8392,7 +8392,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-13T00:00:40.915003+00:00",
+        "fetched_at": "2026-12-13T13:19:37.923220+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -9440,7 +9440,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-13T00:00:40.915003+00:00",
+        "fetched_at": "2026-12-13T13:19:37.923220+00:00",
         "provider_message": ""
       },
       "validation": {
