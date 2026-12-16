@@ -1,36 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T08:01:22.228854+00:00",
+  "generated_at": "2026-12-16T18:54:28.186994+00:00",
   "cadence": "Research model, events and positioning refresh every six hours; source series retain their published cadence",
   "sources": {
     "calendar": {
       "provider": "Trading Economics",
       "mode": "unavailable",
-      "fetched_at": "2026-12-16T08:01:23.677786+00:00",
+      "fetched_at": "2026-12-16T18:54:31.217975+00:00",
       "message": "Calendar retrieval failed; check provider access."
     },
     "positioning": {
       "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
       "cadence": "Weekly; positions as of Tuesday, published Friday",
-      "fetched_at": "2026-12-16T08:01:23.808167+00:00",
+      "fetched_at": "2026-12-16T18:54:31.416172+00:00",
       "message": ""
     },
     "policy_expectations": {
       "provider": "Atlanta Fed Market Probability Tracker",
       "cadence": "Business daily, derived from CME 3-month SOFR options",
-      "fetched_at": "2026-12-16T08:01:33.400422+00:00",
+      "fetched_at": "2026-12-16T18:54:37.112014+00:00",
       "message": "Policy expectations unavailable: HTTP Error 404: Not Found"
     },
     "policy_calendar": {
       "provider": "Federal Reserve FOMC meeting calendar",
       "cadence": "Published years ahead; decision days only",
-      "fetched_at": "2026-12-16T08:01:34.904298+00:00",
+      "fetched_at": "2026-12-16T18:54:38.531342+00:00",
       "message": ""
     },
     "news": {
       "provider": "Central bank press releases (Bank of Japan, Federal Reserve, European Central Bank)",
       "cadence": "Continuous; official primary sources",
-      "fetched_at": "2026-12-16T08:01:34.133954+00:00",
+      "fetched_at": "2026-12-16T18:54:37.707487+00:00",
       "message": ""
     }
   },
@@ -67,19 +67,19 @@
       "base": "BTC",
       "quote": "USD",
       "asset_class": "Crypto",
-      "price": 44467.80859375,
-      "live_price": 44467.80859375,
-      "live_price_at": "2026-12-16T08:00:00+00:00",
+      "price": 43373.48046875,
+      "live_price": 43349.08984375,
+      "live_price_at": "2026-12-16T18:00:00+00:00",
       "price_basis": "Composite",
       "price_note": "Yahoo Finance BTC-USD composite; individual exchange prices can differ.",
       "decimals": 2,
-      "score": -74.7,
+      "score": -73.4,
       "bias": "Bearish",
       "confidence": "Moderate",
       "probabilities": {
-        "Bullish": 0.3585,
-        "Range/neutral": 0.1815,
-        "Bearish": 0.46
+        "Bullish": 0.4042,
+        "Range/neutral": 0.1901,
+        "Bearish": 0.4057
       },
       "sample_size": 120,
       "quality": {
@@ -92,11 +92,11 @@
       "market": {
         "yield_spread": -4.86,
         "macro_label": "US 10Y nominal yield",
-        "volatility": 0.8021253836829857,
+        "volatility": 0.7990371994264573,
         "regime": "High volatility",
         "support20": 43018.3359375,
         "resistance20": 59959.484375,
-        "atr20": 1720.3990234375008,
+        "atr20": 1751.7740234375008,
         "driver": "Nasdaq risk proxy"
       },
       "model": {
@@ -105,19 +105,19 @@
         "audit": [
           {
             "name": "Trend",
-            "contribution": -32.4799999974852
+            "contribution": -32.47999999790487
           },
           {
             "name": "Momentum",
-            "contribution": -25.75871279285249
+            "contribution": -25.75937568376282
           },
           {
             "name": "RSI",
-            "contribution": -8.931107676229896
+            "contribution": -9.158465643143094
           },
           {
             "name": "Cross-asset driver",
-            "contribution": -4.753983745927441
+            "contribution": -3.2735278986738128
           },
           {
             "name": "Rate differential",
@@ -965,14 +965,14 @@
           "close": 44234.39453125,
           "ema_fast": 51139.127362538995,
           "ema_slow": 60014.894774115375,
-          "score": -74.83858727607002
+          "score": -76.60356670005699
         },
         {
           "date": "2026-12-16T00:00:00",
-          "close": 44467.80859375,
-          "ema_fast": 50503.76367027338,
-          "ema_slow": 59405.205119983395,
-          "score": -74.67253179844765
+          "close": 43373.48046875,
+          "ema_fast": 50399.5419440829,
+          "ema_slow": 59362.290291552024,
+          "score": -73.42009680943723
         }
       ],
       "events": {
@@ -1058,7 +1058,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-16T08:01:23.808167+00:00",
+        "fetched_at": "2026-12-16T18:54:31.416172+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -1068,7 +1068,7 @@
           "Directional accuracy is not a CFD strategy return after broker costs."
         ],
         "walk_forward": {
-          "OOS directional accuracy": 0.49340369393139843,
+          "OOS directional accuracy": 0.4940633245382586,
           "OOS observations": 1516.0
         },
         "horizons": [
@@ -1078,10 +1078,10 @@
             "Evaluation windows": 2052,
             "Coverage": 0.8347953216374269,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.4903677758318739,
-            "MA accuracy": 0.4921190893169877,
-            "Majority baseline": 0.49620548744892,
-            "Lift vs baseline": -0.005837711617046104
+            "Model accuracy": 0.4909515469935785,
+            "MA accuracy": 0.49270286047869233,
+            "Majority baseline": 0.4956217162872154,
+            "Lift vs baseline": -0.004670169293636894
           },
           {
             "Horizon": "5D",
@@ -1113,19 +1113,19 @@
       "base": "XAU",
       "quote": "USD",
       "asset_class": "Commodity",
-      "price": 3696.800048828125,
-      "live_price": 3696.800048828125,
-      "live_price_at": "2026-12-16T07:00:00+00:00",
+      "price": 3646.60009765625,
+      "live_price": 3646.60009765625,
+      "live_price_at": "2026-12-16T18:00:00+00:00",
       "price_basis": "COMEX futures",
       "price_note": "COMEX front-month futures history. Spot CFD quotes, contract rolls and financing can differ; these levels are not spot execution prices.",
       "decimals": 2,
-      "score": -61.7,
+      "score": -66.1,
       "bias": "Bearish",
       "confidence": "Moderate",
       "probabilities": {
-        "Bullish": 0.3457,
-        "Range/neutral": 0.1828,
-        "Bearish": 0.4715
+        "Bullish": 0.3246,
+        "Range/neutral": 0.1872,
+        "Bearish": 0.4882
       },
       "sample_size": 120,
       "quality": {
@@ -1138,11 +1138,11 @@
       "market": {
         "yield_spread": -2.78,
         "macro_label": "US 10Y real yield",
-        "volatility": 0.3260631735939235,
+        "volatility": 0.33437846221855033,
         "regime": "High volatility",
         "support20": 3515.39990234375,
         "resistance20": 3801.800048828125,
-        "atr20": 57.23000488281256,
+        "atr20": 59.740002441406304,
         "driver": "US dollar index"
       },
       "model": {
@@ -1151,7 +1151,7 @@
         "audit": [
           {
             "name": "Trend",
-            "contribution": -22.234423010668674
+            "contribution": -22.252871407928946
           },
           {
             "name": "Rate differential",
@@ -1159,19 +1159,19 @@
           },
           {
             "name": "Cross-asset driver",
-            "contribution": -12.644062618182605
+            "contribution": -14.307208488980796
           },
           {
             "name": "Momentum",
-            "contribution": -10.968908515746882
+            "contribution": -12.696515351438604
+          },
+          {
+            "name": "RSI",
+            "contribution": -4.182882170402101
           },
           {
             "name": "Rate impulse",
             "contribution": 3.363579404093269
-          },
-          {
-            "name": "RSI",
-            "contribution": -3.158169400017293
           },
           {
             "name": "Policy overlay",
@@ -2011,14 +2011,14 @@
           "close": 3738.10009765625,
           "ema_fast": 3760.772923583103,
           "ema_slow": 3898.6979222537507,
-          "score": -56.42409038230355
+          "score": -55.56884598953448
         },
         {
           "date": "2026-12-16T00:00:00",
-          "close": 3696.800048828125,
-          "ema_fast": 3754.6802688445337,
-          "ema_slow": 3890.7803585900006,
-          "score": -61.66124053312883
+          "close": 3646.60009765625,
+          "ema_fast": 3749.899321113879,
+          "ema_slow": 3888.811733053849,
+          "score": -66.09515440726382
         }
       ],
       "events": {
@@ -2104,7 +2104,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-16T08:01:23.808167+00:00",
+        "fetched_at": "2026-12-16T18:54:31.416172+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -2159,19 +2159,19 @@
       "base": "AUD",
       "quote": "USD",
       "asset_class": "FX",
-      "price": 0.6411489248275757,
-      "live_price": 0.6411489248275757,
-      "live_price_at": "2026-12-16T07:00:00+00:00",
+      "price": 0.6389368176460266,
+      "live_price": 0.6389368176460266,
+      "live_price_at": "2026-12-16T18:00:00+00:00",
       "price_basis": "Spot",
       "price_note": "Yahoo Finance end-of-day market price",
       "decimals": 5,
-      "score": -59.7,
+      "score": -61.4,
       "bias": "Bearish",
       "confidence": "Low",
       "probabilities": {
-        "Bullish": 0.3709,
-        "Range/neutral": 0.2414,
-        "Bearish": 0.3877
+        "Bullish": 0.3661,
+        "Range/neutral": 0.2459,
+        "Bearish": 0.388
       },
       "sample_size": 120,
       "quality": {
@@ -2184,11 +2184,11 @@
       "market": {
         "yield_spread": 0.133,
         "macro_label": "10Y yield spread",
-        "volatility": 0.081688492794972,
+        "volatility": 0.08479470026988088,
         "regime": "Trending",
-        "support20": 0.6411489248275757,
+        "support20": 0.6389368176460266,
         "resistance20": 0.6712801456451416,
-        "atr20": 0.0026472300291061563,
+        "atr20": 0.0027578353881836082,
         "driver": "Copper"
       },
       "model": {
@@ -2197,23 +2197,23 @@
         "audit": [
           {
             "name": "Trend",
-            "contribution": -21.17359961556477
+            "contribution": -21.20867136407322
           },
           {
             "name": "Rate differential",
             "contribution": -13.842260874115421
           },
           {
-            "name": "Momentum",
-            "contribution": -11.768273909773253
+            "name": "Cross-asset driver",
+            "contribution": -12.676187516176574
           },
           {
-            "name": "Cross-asset driver",
-            "contribution": -11.430552976490452
+            "name": "Momentum",
+            "contribution": -12.196081444578597
           },
           {
             "name": "RSI",
-            "contribution": -6.720751192873023
+            "contribution": -6.755161602540521
           },
           {
             "name": "Rate impulse",
@@ -3061,10 +3061,10 @@
         },
         {
           "date": "2026-12-16T00:00:00",
-          "close": 0.6411489248275757,
-          "ema_fast": 0.6603662707276015,
-          "ema_slow": 0.6754385472071337,
-          "score": -59.66184513177848
+          "close": 0.6389368176460266,
+          "ema_fast": 0.6601555938531681,
+          "ema_slow": 0.6753517979058965,
+          "score": -61.40476936444588
         }
       ],
       "events": {
@@ -3150,7 +3150,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-16T08:01:23.808167+00:00",
+        "fetched_at": "2026-12-16T18:54:31.416172+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -3205,19 +3205,19 @@
       "base": "NZD",
       "quote": "USD",
       "asset_class": "FX",
-      "price": 0.534045398235321,
-      "live_price": 0.534045398235321,
-      "live_price_at": "2026-12-16T07:00:00+00:00",
+      "price": 0.5321980118751526,
+      "live_price": 0.5321980118751526,
+      "live_price_at": "2026-12-16T18:00:00+00:00",
       "price_basis": "Spot",
       "price_note": "Yahoo Finance end-of-day market price",
       "decimals": 5,
-      "score": -54.4,
+      "score": -55.7,
       "bias": "Bearish",
-      "confidence": "Moderate",
+      "confidence": "Low",
       "probabilities": {
-        "Bullish": 0.3637,
-        "Range/neutral": 0.2009,
-        "Bearish": 0.4354
+        "Bullish": 0.3707,
+        "Range/neutral": 0.203,
+        "Bearish": 0.4263
       },
       "sample_size": 120,
       "quality": {
@@ -3230,11 +3230,11 @@
       "market": {
         "yield_spread": -0.08000000000000007,
         "macro_label": "10Y yield spread",
-        "volatility": 0.08600469908725565,
+        "volatility": 0.08696830580288041,
         "regime": "Trending",
-        "support20": 0.534045398235321,
+        "support20": 0.5321980118751526,
         "resistance20": 0.5488564372062683,
-        "atr20": 0.0022842824459076007,
+        "atr20": 0.0023766517639160238,
         "driver": "Global risk proxy"
       },
       "model": {
@@ -3243,11 +3243,11 @@
         "audit": [
           {
             "name": "Trend",
-            "contribution": -20.69331740964966
+            "contribution": -20.77288565805999
           },
           {
             "name": "Cross-asset driver",
-            "contribution": -13.746146017204122
+            "contribution": -13.861869098721222
           },
           {
             "name": "Rate differential",
@@ -3255,11 +3255,11 @@
           },
           {
             "name": "Momentum",
-            "contribution": -8.69930632282041
+            "contribution": -9.49662528289299
           },
           {
             "name": "RSI",
-            "contribution": -5.658685925471033
+            "contribution": -5.898788203480359
           },
           {
             "name": "Rate impulse",
@@ -4103,14 +4103,14 @@
           "close": 0.5349109768867493,
           "ema_fast": 0.543654245186838,
           "ema_slow": 0.552972548122398,
-          "score": -53.83946304512516
+          "score": -55.453013578592426
         },
         {
           "date": "2026-12-16T00:00:00",
-          "close": 0.534045398235321,
-          "ema_fast": 0.5427391169057412,
-          "ema_slow": 0.5522303069503558,
-          "score": -54.44669323451255
+          "close": 0.5321980118751526,
+          "ema_fast": 0.5425631753476299,
+          "ema_slow": 0.5521578604264277,
+          "score": -55.67940580252189
         }
       ],
       "events": {
@@ -4196,7 +4196,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-16T08:01:23.808167+00:00",
+        "fetched_at": "2026-12-16T18:54:31.416172+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -4251,19 +4251,19 @@
       "base": "EUR",
       "quote": "USD",
       "asset_class": "FX",
-      "price": 1.0743446350097656,
-      "live_price": 1.0743446350097656,
-      "live_price_at": "2026-12-16T08:00:00+00:00",
+      "price": 1.067008137702942,
+      "live_price": 1.067008137702942,
+      "live_price_at": "2026-12-16T18:00:00+00:00",
       "price_basis": "Spot",
       "price_note": "Yahoo Finance end-of-day market price",
       "decimals": 5,
-      "score": -41.9,
+      "score": -45.7,
       "bias": "Bearish",
       "confidence": "Moderate",
       "probabilities": {
-        "Bullish": 0.3026,
-        "Range/neutral": 0.2068,
-        "Bearish": 0.4906
+        "Bullish": 0.2749,
+        "Range/neutral": 0.2235,
+        "Bearish": 0.5016
       },
       "sample_size": 120,
       "quality": {
@@ -4278,11 +4278,11 @@
       "market": {
         "yield_spread": -1.6390159091000003,
         "macro_label": "10Y yield spread",
-        "volatility": 0.06040057486859706,
+        "volatility": 0.06344632310235339,
         "regime": "Trending",
-        "support20": 1.0743216276168823,
+        "support20": 1.067008137702942,
         "resistance20": 1.0972130298614502,
-        "atr20": 0.002981072664260901,
+        "atr20": 0.0033455967903137547,
         "driver": "US dollar index"
       },
       "model": {
@@ -4291,19 +4291,19 @@
         "audit": [
           {
             "name": "Trend",
-            "contribution": -20.01147363749031
+            "contribution": -20.25784088291192
           },
           {
             "name": "Cross-asset driver",
-            "contribution": -8.09758475100872
-          },
-          {
-            "name": "RSI",
-            "contribution": -7.116634694904173
+            "contribution": -9.674925755224876
           },
           {
             "name": "Momentum",
-            "contribution": -6.664312779421986
+            "contribution": -8.278046831992413
+          },
+          {
+            "name": "RSI",
+            "contribution": -7.474107155603754
           },
           {
             "name": "Rate differential",
@@ -5151,14 +5151,14 @@
           "close": 1.0743216276168823,
           "ema_fast": 1.0893042397525547,
           "ema_slow": 1.104703010146523,
-          "score": -42.62375102469321
+          "score": -41.999226699454894
         },
         {
           "date": "2026-12-16T00:00:00",
-          "close": 1.0743446350097656,
-          "ema_fast": 1.0878795154913368,
-          "ema_slow": 1.103512485631356,
-          "score": -41.89000586282519
+          "close": 1.067008137702942,
+          "ema_fast": 1.0871808014621154,
+          "ema_slow": 1.1032247798546178,
+          "score": -45.684920625732964
         }
       ],
       "events": {
@@ -5244,7 +5244,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-16T08:01:23.808167+00:00",
+        "fetched_at": "2026-12-16T18:54:31.416172+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -5254,7 +5254,7 @@
           "Directional accuracy is not a CFD strategy return after broker costs."
         ],
         "walk_forward": {
-          "OOS directional accuracy": 0.5184210526315789,
+          "OOS directional accuracy": 0.5197368421052632,
           "OOS observations": 760.0
         },
         "horizons": [
@@ -5264,10 +5264,10 @@
             "Evaluation windows": 1317,
             "Coverage": 0.6461655277145026,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.5146886016451234,
-            "MA accuracy": 0.49588719153936545,
-            "Majority baseline": 0.4806110458284371,
-            "Lift vs baseline": 0.03407755581668631
+            "Model accuracy": 0.5158636897767332,
+            "MA accuracy": 0.4970622796709753,
+            "Majority baseline": 0.4794359576968273,
+            "Lift vs baseline": 0.03642773207990596
           },
           {
             "Horizon": "5D",
@@ -5299,19 +5299,19 @@
       "base": "USD",
       "quote": "CHF",
       "asset_class": "FX",
-      "price": 0.8707200288772583,
-      "live_price": 0.8707200288772583,
-      "live_price_at": "2026-12-16T08:00:00+00:00",
+      "price": 0.873769998550415,
+      "live_price": 0.8737800121307373,
+      "live_price_at": "2026-12-16T18:00:00+00:00",
       "price_basis": "Spot",
       "price_note": "Yahoo Finance end-of-day market price",
       "decimals": 5,
-      "score": 40.1,
-      "bias": "Bearish",
+      "score": 42.3,
+      "bias": "Bullish",
       "confidence": "Low",
       "probabilities": {
-        "Bullish": 0.3788,
-        "Range/neutral": 0.2322,
-        "Bearish": 0.389
+        "Bullish": 0.4134,
+        "Range/neutral": 0.2061,
+        "Bearish": 0.3805
       },
       "sample_size": 120,
       "quality": {
@@ -5324,11 +5324,11 @@
       "market": {
         "yield_spread": 4.28,
         "macro_label": "10Y yield spread",
-        "volatility": 0.07579384609081236,
+        "volatility": 0.07864576963923935,
         "regime": "Trending",
         "support20": 0.8312100172042847,
-        "resistance20": 0.8707200288772583,
-        "atr20": 0.003421503305435203,
+        "resistance20": 0.873769998550415,
+        "atr20": 0.0035740017890930364,
         "driver": "VIX risk stress"
       },
       "model": {
@@ -5337,19 +5337,19 @@
         "audit": [
           {
             "name": "Trend",
-            "contribution": 19.086268985888484
+            "contribution": 19.214093540879176
+          },
+          {
+            "name": "Momentum",
+            "contribution": 9.437449713568654
           },
           {
             "name": "Rate differential",
             "contribution": 8.855265684181866
           },
           {
-            "name": "Momentum",
-            "contribution": 8.796272576439252
-          },
-          {
             "name": "RSI",
-            "contribution": 7.5001236722509335
+            "contribution": 7.584346361562115
           },
           {
             "name": "Rate impulse",
@@ -5357,7 +5357,7 @@
           },
           {
             "name": "Cross-asset driver",
-            "contribution": 2.339967436784425
+            "contribution": 3.64629680073942
           },
           {
             "name": "Policy overlay",
@@ -6197,14 +6197,14 @@
           "close": 0.8665800094604492,
           "ema_fast": 0.8490154733003187,
           "ema_slow": 0.8379282447612582,
-          "score": 39.60645499036047
+          "score": 38.31178824674491
         },
         {
           "date": "2026-12-16T00:00:00",
-          "close": 0.8707200288772583,
-          "ema_fast": 0.8510825738314558,
-          "ema_slow": 0.8392141970795327,
-          "score": 40.132395265831306
+          "close": 0.873769998550415,
+          "ema_fast": 0.8513730471336612,
+          "ema_slow": 0.839333803733382,
+          "score": 42.29194901121757
         }
       ],
       "events": {
@@ -6290,7 +6290,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-16T08:01:23.808167+00:00",
+        "fetched_at": "2026-12-16T18:54:31.416172+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -6345,19 +6345,19 @@
       "base": "GBP",
       "quote": "USD",
       "asset_class": "FX",
-      "price": 1.2783963680267334,
-      "live_price": 1.2783963680267334,
-      "live_price_at": "2026-12-16T08:00:00+00:00",
+      "price": 1.2746485471725464,
+      "live_price": 1.2746485471725464,
+      "live_price_at": "2026-12-16T18:00:00+00:00",
       "price_basis": "Spot",
       "price_note": "Yahoo Finance end-of-day market price",
       "decimals": 5,
-      "score": -34.5,
-      "bias": "Bullish",
+      "score": -36.8,
+      "bias": "Bearish",
       "confidence": "Low",
       "probabilities": {
-        "Bullish": 0.3986,
-        "Range/neutral": 0.2082,
-        "Bearish": 0.3932
+        "Bullish": 0.3437,
+        "Range/neutral": 0.224,
+        "Bearish": 0.4322
       },
       "sample_size": 120,
       "quality": {
@@ -6370,11 +6370,11 @@
       "market": {
         "yield_spread": 0.3373999999999997,
         "macro_label": "10Y yield spread",
-        "volatility": 0.059704226622242035,
+        "volatility": 0.06273605439200783,
         "regime": "Trending",
-        "support20": 1.2783963680267334,
+        "support20": 1.2746485471725464,
         "resistance20": 1.3146650791168213,
-        "atr20": 0.003931576013565084,
+        "atr20": 0.004118967056274436,
         "driver": "US dollar index"
       },
       "model": {
@@ -6383,19 +6383,19 @@
         "audit": [
           {
             "name": "Trend",
-            "contribution": -17.58464289131147
+            "contribution": -17.760058881688956
           },
           {
             "name": "Momentum",
-            "contribution": -10.094466205705537
-          },
-          {
-            "name": "RSI",
-            "contribution": -7.465054835771631
+            "contribution": -10.766681409241258
           },
           {
             "name": "Cross-asset driver",
-            "contribution": -7.186762429246568
+            "contribution": -8.586682950708058
+          },
+          {
+            "name": "RSI",
+            "contribution": -7.558521065978937
           },
           {
             "name": "Rate impulse",
@@ -7243,14 +7243,14 @@
           "close": 1.2848516702651978,
           "ema_fast": 1.3040893729210357,
           "ema_slow": 1.3168640190506316,
-          "score": -27.200566796746667
+          "score": -26.64628942950896
         },
         {
           "date": "2026-12-16T00:00:00",
-          "close": 1.2783963680267334,
-          "ema_fast": 1.3016424200739594,
-          "ema_slow": 1.315355483716361,
-          "score": -34.46107689152555
+          "close": 1.2746485471725464,
+          "ema_fast": 1.301285484754513,
+          "ema_slow": 1.3152085103495301,
+          "score": -36.80209483710755
         }
       ],
       "events": {
@@ -7336,7 +7336,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-16T08:01:23.808167+00:00",
+        "fetched_at": "2026-12-16T18:54:31.416172+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -7391,19 +7391,19 @@
       "base": "USD",
       "quote": "JPY",
       "asset_class": "FX",
-      "price": 162.07200622558594,
-      "live_price": 162.08099365234375,
-      "live_price_at": "2026-12-16T08:00:00+00:00",
+      "price": 162.23800659179688,
+      "live_price": 162.23899841308594,
+      "live_price_at": "2026-12-16T18:00:00+00:00",
       "price_basis": "Spot",
       "price_note": "Yahoo Finance end-of-day market price",
       "decimals": 3,
-      "score": 31.0,
+      "score": 32.1,
       "bias": "Bullish",
       "confidence": "Moderate",
       "probabilities": {
-        "Bullish": 0.4934,
-        "Range/neutral": 0.2229,
-        "Bearish": 0.2838
+        "Bullish": 0.484,
+        "Range/neutral": 0.2164,
+        "Bearish": 0.2996
       },
       "sample_size": 120,
       "quality": {
@@ -7416,11 +7416,11 @@
       "market": {
         "yield_spread": 2.22,
         "macro_label": "10Y yield spread",
-        "volatility": 0.03848211616916559,
+        "volatility": 0.03904469240327693,
         "regime": "Range / transition",
         "support20": 158.93099975585938,
-        "resistance20": 162.07200622558594,
-        "atr20": 0.3114997863769561,
+        "resistance20": 162.23800659179688,
+        "atr20": 0.3197998046875029,
         "driver": "VIX risk stress"
       },
       "model": {
@@ -7433,7 +7433,7 @@
           },
           {
             "name": "Trend",
-            "contribution": 8.513621001927708
+            "contribution": 8.580625869213012
           },
           {
             "name": "Rate impulse",
@@ -7441,15 +7441,15 @@
           },
           {
             "name": "RSI",
-            "contribution": 6.2515838392210625
+            "contribution": 6.337361444687231
           },
           {
             "name": "Momentum",
-            "contribution": 3.723309916530998
+            "contribution": 3.946646229774263
           },
           {
             "name": "Cross-asset driver",
-            "contribution": 1.403980462070655
+            "contribution": 2.1877780804436515
           },
           {
             "name": "Policy overlay",
@@ -8289,14 +8289,14 @@
           "close": 161.76199340820312,
           "ema_fast": 160.3430611913467,
           "ema_slow": 159.4047198701377,
-          "score": 29.92286196487202
+          "score": 29.146061918702685
         },
         {
           "date": "2026-12-16T00:00:00",
-          "close": 162.07200622558594,
-          "ema_fast": 160.507722623179,
-          "ema_slow": 159.50931933505726,
-          "score": 30.962946860905063
+          "close": 162.23800659179688,
+          "ema_fast": 160.52353218186576,
+          "ema_slow": 159.51582915334004,
+          "score": 32.1228632652728
         }
       ],
       "events": {
@@ -8382,7 +8382,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-16T08:01:23.808167+00:00",
+        "fetched_at": "2026-12-16T18:54:31.416172+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -8437,19 +8437,19 @@
       "base": "USD",
       "quote": "CAD",
       "asset_class": "FX",
-      "price": 1.4447599649429321,
-      "live_price": 1.4447599649429321,
-      "live_price_at": "2026-12-16T08:00:00+00:00",
+      "price": 1.4479600191116333,
+      "live_price": 1.4479399919509888,
+      "live_price_at": "2026-12-16T18:00:00+00:00",
       "price_basis": "Spot",
       "price_note": "Yahoo Finance end-of-day market price",
       "decimals": 5,
-      "score": 30.4,
+      "score": 30.7,
       "bias": "Bullish",
       "confidence": "Moderate",
       "probabilities": {
-        "Bullish": 0.4462,
-        "Range/neutral": 0.1899,
-        "Bearish": 0.3639
+        "Bullish": 0.4461,
+        "Range/neutral": 0.1898,
+        "Bearish": 0.364
       },
       "sample_size": 120,
       "quality": {
@@ -8462,11 +8462,11 @@
       "market": {
         "yield_spread": 1.1370000000000005,
         "macro_label": "10Y yield spread",
-        "volatility": 0.05026152360501233,
+        "volatility": 0.051403900365201864,
         "regime": "Range / transition",
         "support20": 1.4215600490570068,
-        "resistance20": 1.4447599649429321,
-        "atr20": 0.0035115063190460623,
+        "resistance20": 1.4479600191116333,
+        "atr20": 0.0036715090274811214,
         "driver": "WTI crude oil"
       },
       "model": {
@@ -8475,27 +8475,27 @@
         "audit": [
           {
             "name": "Rate differential",
-            "contribution": 11.07662310249237
+            "contribution": 9.283265076374558
           },
           {
             "name": "Cross-asset driver",
-            "contribution": 8.549735856151367
+            "contribution": 8.769249414934222
           },
           {
             "name": "Trend",
-            "contribution": 8.282832703653266
+            "contribution": 8.429544292502051
           },
           {
             "name": "RSI",
-            "contribution": 5.911746060948024
+            "contribution": 6.141167166321557
           },
           {
             "name": "Rate impulse",
-            "contribution": -5.859548263376055
+            "contribution": -4.910859496924694
           },
           {
             "name": "Momentum",
-            "contribution": 2.449042163270958
+            "contribution": 2.956917704643801
           },
           {
             "name": "Policy overlay",
@@ -9339,10 +9339,10 @@
         },
         {
           "date": "2026-12-16T00:00:00",
-          "close": 1.4447599649429321,
-          "ema_fast": 1.4301554260289655,
-          "ema_slow": 1.4215392396958089,
-          "score": 30.410431623139928
+          "close": 1.4479600191116333,
+          "ema_fast": 1.4304601930926513,
+          "ema_slow": 1.42166473201615,
+          "score": 30.669284157851497
         }
       ],
       "events": {
@@ -9428,7 +9428,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-16T08:01:23.808167+00:00",
+        "fetched_at": "2026-12-16T18:54:31.416172+00:00",
         "provider_message": ""
       },
       "validation": {
