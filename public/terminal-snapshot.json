@@ -1,36 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T22:01:47.848928+00:00",
+  "generated_at": "2026-12-31T02:36:09.541861+00:00",
   "cadence": "Research model, events and positioning refresh every six hours; source series retain their published cadence",
   "sources": {
     "calendar": {
       "provider": "Trading Economics",
       "mode": "unavailable",
-      "fetched_at": "2026-12-30T22:01:49.239146+00:00",
+      "fetched_at": "2026-12-31T02:36:11.695470+00:00",
       "message": "Calendar retrieval failed; check provider access."
     },
     "positioning": {
       "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
       "cadence": "Weekly; positions as of Tuesday, published Friday",
-      "fetched_at": "2026-12-30T22:01:49.408603+00:00",
+      "fetched_at": "2026-12-31T02:36:11.935255+00:00",
       "message": ""
     },
     "policy_expectations": {
       "provider": "Atlanta Fed Market Probability Tracker",
       "cadence": "Business daily, derived from CME 3-month SOFR options",
-      "fetched_at": "2026-12-30T22:01:55.482464+00:00",
+      "fetched_at": "2026-12-31T02:36:16.045583+00:00",
       "message": "Policy expectations unavailable: HTTP Error 404: Not Found"
     },
     "policy_calendar": {
       "provider": "Federal Reserve FOMC meeting calendar",
       "cadence": "Published years ahead; decision days only",
-      "fetched_at": "2026-12-30T22:01:57.195178+00:00",
+      "fetched_at": "2026-12-31T02:36:17.790770+00:00",
       "message": ""
     },
     "news": {
       "provider": "Central bank press releases (Bank of Japan, Federal Reserve, European Central Bank)",
       "cadence": "Continuous; official primary sources",
-      "fetched_at": "2026-12-30T22:01:56.105887+00:00",
+      "fetched_at": "2026-12-31T02:36:16.753478+00:00",
       "message": ""
     }
   },
@@ -40,25 +40,25 @@
       "date": "2027-01-27",
       "label": "FOMC decision (January 26-27)",
       "projections": false,
-      "days_away": 28
+      "days_away": 27
     },
     {
       "date": "2027-03-17",
       "label": "FOMC decision (March 16-17)",
       "projections": true,
-      "days_away": 77
+      "days_away": 76
     },
     {
       "date": "2027-04-28",
       "label": "FOMC decision (April 27-28)",
       "projections": false,
-      "days_away": 119
+      "days_away": 118
     },
     {
       "date": "2027-06-09",
       "label": "FOMC decision (June 8-9)",
       "projections": true,
-      "days_away": 161
+      "days_away": 160
     }
   ],
   "pairs": [
@@ -67,36 +67,36 @@
       "base": "XAU",
       "quote": "USD",
       "asset_class": "Commodity",
-      "price": 3532.39990234375,
+      "price": 3541.699951171875,
       "live_price": null,
       "live_price_at": null,
       "price_basis": "COMEX futures",
       "price_note": "COMEX front-month futures history. Spot CFD quotes, contract rolls and financing can differ; these levels are not spot execution prices.",
       "decimals": 2,
-      "score": -64.4,
+      "score": -63.9,
       "bias": "Bearish",
-      "confidence": "Moderate",
+      "confidence": "High",
       "probabilities": {
-        "Bullish": 0.3158,
-        "Range/neutral": 0.1806,
-        "Bearish": 0.5036
+        "Bullish": 0.3099,
+        "Range/neutral": 0.1757,
+        "Bearish": 0.5145
       },
       "sample_size": 120,
       "quality": {
         "grade": "A",
         "completeness": 1.0,
         "last_price": "2026-12-30T00:00:00",
-        "price_age_days": 0,
+        "price_age_days": 1,
         "stale_inputs": []
       },
       "market": {
         "yield_spread": -2.89,
         "macro_label": "US 10Y real yield",
-        "volatility": 0.2198123740562013,
+        "volatility": 0.21879557190453947,
         "regime": "High volatility",
-        "support20": 3532.39990234375,
+        "support20": 3541.699951171875,
         "resistance20": 3801.800048828125,
-        "atr20": 40.545007324218815,
+        "atr20": 40.08000488281256,
         "driver": "US dollar index"
       },
       "model": {
@@ -105,7 +105,7 @@
         "audit": [
           {
             "name": "Trend",
-            "contribution": -22.27341483811808
+            "contribution": -22.270548375872938
           },
           {
             "name": "Rate differential",
@@ -113,15 +113,15 @@
           },
           {
             "name": "Cross-asset driver",
-            "contribution": -8.670932464783126
+            "contribution": -8.929943888369065
           },
           {
             "name": "Momentum",
-            "contribution": -7.555542127161564
+            "contribution": -6.923189223608321
           },
           {
             "name": "RSI",
-            "contribution": -5.175488733080567
+            "contribution": -5.060023130428936
           },
           {
             "name": "Rate impulse",
@@ -969,10 +969,10 @@
         },
         {
           "date": "2026-12-30T00:00:00",
-          "close": 3532.39990234375,
-          "ema_fast": 3667.531954019203,
-          "ema_slow": 3807.1155275487854,
-          "score": -64.41118577291395
+          "close": 3541.699951171875,
+          "ema_fast": 3668.417672955215,
+          "ema_slow": 3807.4802353459663,
+          "score": -63.919512228049875
         }
       ],
       "events": {
@@ -1020,7 +1020,7 @@
           "currency": "XAU",
           "available": true,
           "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
+          "age_days": 3,
           "leveraged_change": -1178.0,
           "open_interest_change": -543.0,
           "history_observations": 156,
@@ -1039,7 +1039,7 @@
           "currency": "USD",
           "available": true,
           "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
+          "age_days": 3,
           "leveraged_change": -1008.0,
           "open_interest_change": -806.0,
           "history_observations": 156,
@@ -1058,7 +1058,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-30T22:01:49.408603+00:00",
+        "fetched_at": "2026-12-31T02:36:11.935255+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -1068,20 +1068,20 @@
           "Directional accuracy is not a CFD strategy return after broker costs."
         ],
         "walk_forward": {
-          "OOS directional accuracy": 0.5258215962441315,
-          "OOS observations": 852.0
+          "OOS directional accuracy": 0.5252643948296122,
+          "OOS observations": 851.0
         },
         "horizons": [
           {
             "Horizon": "1D",
-            "OOS observations": 950,
-            "Evaluation windows": 1257,
-            "Coverage": 0.7557677008750995,
+            "OOS observations": 949,
+            "Evaluation windows": 1256,
+            "Coverage": 0.7555732484076433,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.5263157894736842,
-            "MA accuracy": 0.5442105263157895,
-            "Majority baseline": 0.5431578947368421,
-            "Lift vs baseline": -0.01684210526315788
+            "Model accuracy": 0.5258166491043204,
+            "MA accuracy": 0.5437302423603794,
+            "Majority baseline": 0.5426765015806112,
+            "Lift vs baseline": -0.01685985247629085
           },
           {
             "Horizon": "5D",
@@ -1089,21 +1089,21 @@
             "Evaluation windows": 251,
             "Coverage": 0.7529880478087649,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.544973544973545,
-            "MA accuracy": 0.582010582010582,
-            "Majority baseline": 0.5291005291005291,
-            "Lift vs baseline": 0.015873015873015928
+            "Model accuracy": 0.5555555555555556,
+            "MA accuracy": 0.5767195767195767,
+            "Majority baseline": 0.5767195767195767,
+            "Lift vs baseline": -0.021164021164021163
           },
           {
             "Horizon": "20D",
-            "OOS observations": 43,
+            "OOS observations": 47,
             "Evaluation windows": 62,
-            "Coverage": 0.6935483870967742,
+            "Coverage": 0.7580645161290323,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.6511627906976745,
-            "MA accuracy": 0.6511627906976745,
-            "Majority baseline": 0.5813953488372093,
-            "Lift vs baseline": 0.06976744186046513
+            "Model accuracy": 0.5957446808510638,
+            "MA accuracy": 0.6382978723404256,
+            "Majority baseline": 0.5319148936170213,
+            "Lift vs baseline": 0.06382978723404253
           }
         ]
       }
@@ -1113,25 +1113,25 @@
       "base": "EUR",
       "quote": "USD",
       "asset_class": "FX",
-      "price": 1.0595465898513794,
-      "live_price": 1.0595465898513794,
-      "live_price_at": "2026-12-30T22:00:00+00:00",
+      "price": 1.0596587657928467,
+      "live_price": 1.0596587657928467,
+      "live_price_at": "2026-12-31T02:00:00+00:00",
       "price_basis": "Spot",
       "price_note": "Yahoo Finance end-of-day market price",
       "decimals": 5,
-      "score": -43.3,
+      "score": -42.6,
       "bias": "Bearish",
       "confidence": "Moderate",
       "probabilities": {
-        "Bullish": 0.2795,
-        "Range/neutral": 0.2004,
-        "Bearish": 0.5201
+        "Bullish": 0.2851,
+        "Range/neutral": 0.1934,
+        "Bearish": 0.5215
       },
       "sample_size": 120,
       "quality": {
         "grade": "C",
         "completeness": 0.75,
-        "last_price": "2026-12-30T00:00:00",
+        "last_price": "2026-12-31T00:00:00",
         "price_age_days": 0,
         "stale_inputs": [
           "base yield"
@@ -1140,11 +1140,11 @@
       "market": {
         "yield_spread": -1.8490159091000002,
         "macro_label": "10Y yield spread",
-        "volatility": 0.07008171216251328,
+        "volatility": 0.06745223455429518,
         "regime": "Trending",
-        "support20": 1.0595465898513794,
+        "support20": 1.0596587657928467,
         "resistance20": 1.0892059803009033,
-        "atr20": 0.0037627398967743147,
+        "atr20": 0.0036348223686218485,
         "driver": "US dollar index"
       },
       "model": {
@@ -1153,19 +1153,19 @@
         "audit": [
           {
             "name": "Trend",
-            "contribution": -20.8121680320323
+            "contribution": -20.8646222638116
           },
           {
             "name": "Cross-asset driver",
-            "contribution": -7.753755854890192
-          },
-          {
-            "name": "Momentum",
-            "contribution": -7.590262736620396
+            "contribution": -7.5266407246331655
           },
           {
             "name": "RSI",
-            "contribution": -7.140997961653282
+            "contribution": -7.14921010265458
+          },
+          {
+            "name": "Momentum",
+            "contribution": -7.026684234443514
           },
           {
             "name": "Rate differential",
@@ -1182,13 +1182,6 @@
         ]
       },
       "history": [
-        {
-          "date": "2026-07-15T00:00:00",
-          "close": 1.1424654722213745,
-          "ema_fast": 1.143943938804341,
-          "ema_slow": 1.1515172326057832,
-          "score": -17.060484393977383
-        },
         {
           "date": "2026-07-16T00:00:00",
           "close": 1.1470258235931396,
@@ -2017,10 +2010,17 @@
         },
         {
           "date": "2026-12-30T00:00:00",
-          "close": 1.0595465898513794,
-          "ema_fast": 1.0759102050838985,
-          "ema_slow": 1.092810255763325,
-          "score": -43.29718458519617
+          "close": 1.062925100326538,
+          "ema_fast": 1.0762319679862944,
+          "ema_slow": 1.0929427463701942,
+          "score": -42.42315516814624
+        },
+        {
+          "date": "2026-12-31T00:00:00",
+          "close": 1.0596587657928467,
+          "ema_fast": 1.0746535677773947,
+          "ema_slow": 1.091637492229906,
+          "score": -42.567157325542865
         }
       ],
       "events": {
@@ -2068,7 +2068,7 @@
           "currency": "EUR",
           "available": true,
           "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
+          "age_days": 3,
           "leveraged_change": -4229.0,
           "open_interest_change": 8200.0,
           "history_observations": 156,
@@ -2087,7 +2087,7 @@
           "currency": "USD",
           "available": true,
           "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
+          "age_days": 3,
           "leveraged_change": -1008.0,
           "open_interest_change": -806.0,
           "history_observations": 156,
@@ -2106,7 +2106,7 @@
         "warning": "Positioning is extremely one-sided; reversal and squeeze risk may be elevated.",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-30T22:01:49.408603+00:00",
+        "fetched_at": "2026-12-31T02:36:11.935255+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -2133,14 +2133,14 @@
           },
           {
             "Horizon": "5D",
-            "OOS observations": 172,
+            "OOS observations": 171,
             "Evaluation windows": 263,
-            "Coverage": 0.6539923954372624,
+            "Coverage": 0.6501901140684411,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.5581395348837209,
-            "MA accuracy": 0.563953488372093,
-            "Majority baseline": 0.48255813953488375,
-            "Lift vs baseline": 0.07558139534883718
+            "Model accuracy": 0.5029239766081871,
+            "MA accuracy": 0.4853801169590643,
+            "Majority baseline": 0.4678362573099415,
+            "Lift vs baseline": 0.03508771929824561
           },
           {
             "Horizon": "20D",
@@ -2149,9 +2149,9 @@
             "Coverage": 0.6153846153846154,
             "Validation method": "Non-overlapping; training-only majority baseline",
             "Model accuracy": 0.525,
-            "MA accuracy": 0.5,
-            "Majority baseline": 0.525,
-            "Lift vs baseline": 0.0
+            "MA accuracy": 0.475,
+            "Majority baseline": 0.475,
+            "Lift vs baseline": 0.050000000000000044
           }
         ]
       }
@@ -2161,25 +2161,25 @@
       "base": "GBP",
       "quote": "USD",
       "asset_class": "FX",
-      "price": 1.2710517644882202,
-      "live_price": 1.2710517644882202,
-      "live_price_at": "2026-12-30T22:00:00+00:00",
+      "price": 1.2692770957946777,
+      "live_price": 1.2692770957946777,
+      "live_price_at": "2026-12-31T02:00:00+00:00",
       "price_basis": "Spot",
       "price_note": "Yahoo Finance end-of-day market price",
       "decimals": 5,
-      "score": -42.5,
+      "score": -42.3,
       "bias": "Bearish",
       "confidence": "Low",
       "probabilities": {
-        "Bullish": 0.3808,
-        "Range/neutral": 0.1904,
-        "Bearish": 0.4288
+        "Bullish": 0.3733,
+        "Range/neutral": 0.1961,
+        "Bearish": 0.4307
       },
       "sample_size": 120,
       "quality": {
         "grade": "C",
         "completeness": 0.75,
-        "last_price": "2026-12-30T00:00:00",
+        "last_price": "2026-12-31T00:00:00",
         "price_age_days": 0,
         "stale_inputs": [
           "base yield"
@@ -2188,11 +2188,11 @@
       "market": {
         "yield_spread": 0.12739999999999974,
         "macro_label": "10Y yield spread",
-        "volatility": 0.05709079984656516,
+        "volatility": 0.05616372993520236,
         "regime": "Trending",
-        "support20": 1.2710517644882202,
+        "support20": 1.2692770957946777,
         "resistance20": 1.3050400018692017,
-        "atr20": 0.0034862816333770955,
+        "atr20": 0.0034451723098755096,
         "driver": "US dollar index"
       },
       "model": {
@@ -2201,19 +2201,19 @@
         "audit": [
           {
             "name": "Trend",
-            "contribution": -19.957858478670655
+            "contribution": -20.112804894783405
           },
           {
             "name": "Momentum",
-            "contribution": -8.381572795510868
+            "contribution": -8.217981183442873
           },
           {
             "name": "RSI",
-            "contribution": -7.229766356947728
+            "contribution": -7.330079661447264
           },
           {
             "name": "Cross-asset driver",
-            "contribution": -6.881607661659092
+            "contribution": -6.680038609227586
           },
           {
             "name": "Rate differential",
@@ -2230,13 +2230,6 @@
         ]
       },
       "history": [
-        {
-          "date": "2026-07-15T00:00:00",
-          "close": 1.3397103548049927,
-          "ema_fast": 1.33440334481181,
-          "ema_slow": 1.3368689526702204,
-          "score": -2.3217029710058164
-        },
         {
           "date": "2026-07-16T00:00:00",
           "close": 1.3541291952133179,
@@ -3065,10 +3058,17 @@
         },
         {
           "date": "2026-12-30T00:00:00",
-          "close": 1.2710517644882202,
-          "ema_fast": 1.2870755211913556,
-          "ema_slow": 1.3038979390921575,
-          "score": -42.45080529278834
+          "close": 1.273236632347107,
+          "ema_fast": 1.287283603844583,
+          "ema_slow": 1.3039836201846629,
+          "score": -41.97284490394477
+        },
+        {
+          "date": "2026-12-31T00:00:00",
+          "close": 1.2692770957946777,
+          "ema_fast": 1.2855686983160206,
+          "ema_slow": 1.3026225800125064,
+          "score": -42.34090434890113
         }
       ],
       "events": {
@@ -3116,7 +3116,7 @@
           "currency": "GBP",
           "available": true,
           "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
+          "age_days": 3,
           "leveraged_change": -2680.0,
           "open_interest_change": -5199.0,
           "history_observations": 156,
@@ -3135,7 +3135,7 @@
           "currency": "USD",
           "available": true,
           "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
+          "age_days": 3,
           "leveraged_change": -1008.0,
           "open_interest_change": -806.0,
           "history_observations": 156,
@@ -3154,7 +3154,7 @@
         "warning": "Positioning is extremely one-sided; reversal and squeeze risk may be elevated.",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-30T22:01:49.408603+00:00",
+        "fetched_at": "2026-12-31T02:36:11.935255+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -3164,7 +3164,7 @@
           "Directional accuracy is not a CFD strategy return after broker costs."
         ],
         "walk_forward": {
-          "OOS directional accuracy": 0.5272244355909694,
+          "OOS directional accuracy": 0.5285524568393094,
           "OOS observations": 753.0
         },
         "horizons": [
@@ -3174,32 +3174,32 @@
             "Evaluation windows": 1316,
             "Coverage": 0.6428571428571429,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.5283687943262412,
-            "MA accuracy": 0.5224586288416075,
-            "Majority baseline": 0.49527186761229314,
-            "Lift vs baseline": 0.03309692671394804
+            "Model accuracy": 0.5295508274231678,
+            "MA accuracy": 0.5236406619385343,
+            "Majority baseline": 0.5047281323877069,
+            "Lift vs baseline": 0.024822695035460973
           },
           {
             "Horizon": "5D",
-            "OOS observations": 170,
+            "OOS observations": 169,
             "Evaluation windows": 263,
-            "Coverage": 0.6463878326996197,
+            "Coverage": 0.6425855513307985,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.5411764705882353,
-            "MA accuracy": 0.5352941176470588,
-            "Majority baseline": 0.5176470588235295,
-            "Lift vs baseline": 0.0235294117647058
+            "Model accuracy": 0.4911242603550296,
+            "MA accuracy": 0.48520710059171596,
+            "Majority baseline": 0.4556213017751479,
+            "Lift vs baseline": 0.03550295857988167
           },
           {
             "Horizon": "20D",
-            "OOS observations": 41,
+            "OOS observations": 40,
             "Evaluation windows": 65,
-            "Coverage": 0.6307692307692307,
+            "Coverage": 0.6153846153846154,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.3902439024390244,
-            "MA accuracy": 0.43902439024390244,
-            "Majority baseline": 0.4878048780487805,
-            "Lift vs baseline": -0.09756097560975607
+            "Model accuracy": 0.425,
+            "MA accuracy": 0.45,
+            "Majority baseline": 0.525,
+            "Lift vs baseline": -0.10000000000000003
           }
         ]
       }
@@ -3209,25 +3209,25 @@
       "base": "USD",
       "quote": "CHF",
       "asset_class": "FX",
-      "price": 0.8676699995994568,
-      "live_price": 0.8676699995994568,
-      "live_price_at": "2026-12-30T22:00:00+00:00",
+      "price": 0.8693100214004517,
+      "live_price": 0.8693100214004517,
+      "live_price_at": "2026-12-31T02:00:00+00:00",
       "price_basis": "Spot",
       "price_note": "Yahoo Finance end-of-day market price",
       "decimals": 5,
-      "score": 40.3,
+      "score": 38.1,
       "bias": "Bearish",
-      "confidence": "Low",
+      "confidence": "Moderate",
       "probabilities": {
-        "Bullish": 0.3718,
-        "Range/neutral": 0.2393,
-        "Bearish": 0.3888
+        "Bullish": 0.3325,
+        "Range/neutral": 0.2317,
+        "Bearish": 0.4358
       },
       "sample_size": 120,
       "quality": {
         "grade": "C",
         "completeness": 0.75,
-        "last_price": "2026-12-30T00:00:00",
+        "last_price": "2026-12-31T00:00:00",
         "price_age_days": 0,
         "stale_inputs": [
           "quote yield"
@@ -3236,11 +3236,11 @@
       "market": {
         "yield_spread": 4.49,
         "macro_label": "10Y yield spread",
-        "volatility": 0.07179319210231751,
+        "volatility": 0.06931777607841834,
         "regime": "Trending",
-        "support20": 0.8470399975776672,
+        "support20": 0.8483499884605408,
         "resistance20": 0.8726300001144409,
-        "atr20": 0.003142005205154437,
+        "atr20": 0.002943506836891193,
         "driver": "VIX risk stress"
       },
       "model": {
@@ -3249,19 +3249,19 @@
         "audit": [
           {
             "name": "Trend",
-            "contribution": 19.514380030406155
+            "contribution": 19.535683251948765
           },
           {
             "name": "Momentum",
-            "contribution": 8.061855529375874
-          },
-          {
-            "name": "Cross-asset driver",
-            "contribution": 6.680128608432624
+            "contribution": 7.020662731964581
           },
           {
             "name": "RSI",
-            "contribution": 6.0273719986645595
+            "contribution": 6.336140294378039
+          },
+          {
+            "name": "Cross-asset driver",
+            "contribution": 5.215700971189201
           },
           {
             "name": "Rate differential",
@@ -3278,13 +3278,6 @@
         ]
       },
       "history": [
-        {
-          "date": "2026-07-15T00:00:00",
-          "close": 0.8090599775314331,
-          "ema_fast": 0.8061437663841198,
-          "ema_slow": 0.7992223123410356,
-          "score": 40.4813979808844
-        },
         {
           "date": "2026-07-16T00:00:00",
           "close": 0.8046600222587585,
@@ -4113,10 +4106,17 @@
         },
         {
           "date": "2026-12-30T00:00:00",
-          "close": 0.8676699995994568,
-          "ema_fast": 0.859916788421729,
-          "ema_slow": 0.8473427465449342,
-          "score": 40.28373616687921
+          "close": 0.8678900003433228,
+          "ema_fast": 0.8599377408735257,
+          "ema_slow": 0.8473513740250859,
+          "score": 40.387709097454014
+        },
+        {
+          "date": "2026-12-31T00:00:00",
+          "close": 0.8693100214004517,
+          "ema_fast": 0.8608303390189472,
+          "ema_slow": 0.8482124974515709,
+          "score": 38.108187249480586
         }
       ],
       "events": {
@@ -4164,7 +4164,7 @@
           "currency": "USD",
           "available": true,
           "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
+          "age_days": 3,
           "leveraged_change": -1008.0,
           "open_interest_change": -806.0,
           "history_observations": 156,
@@ -4183,7 +4183,7 @@
           "currency": "CHF",
           "available": true,
           "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
+          "age_days": 3,
           "leveraged_change": -1962.0,
           "open_interest_change": -2582.0,
           "history_observations": 156,
@@ -4202,7 +4202,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-30T22:01:49.408603+00:00",
+        "fetched_at": "2026-12-31T02:36:11.935255+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -4212,7 +4212,7 @@
           "Directional accuracy is not a CFD strategy return after broker costs."
         ],
         "walk_forward": {
-          "OOS directional accuracy": 0.5328376703841388,
+          "OOS directional accuracy": 0.5340768277571252,
           "OOS observations": 807.0
         },
         "horizons": [
@@ -4222,1058 +4222,10 @@
             "Evaluation windows": 1316,
             "Coverage": 0.6322188449848024,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.5288461538461539,
+            "Model accuracy": 0.5300480769230769,
             "MA accuracy": 0.5252403846153846,
             "Majority baseline": 0.5372596153846154,
-            "Lift vs baseline": -0.008413461538461564
-          },
-          {
-            "Horizon": "5D",
-            "OOS observations": 167,
-            "Evaluation windows": 263,
-            "Coverage": 0.6349809885931559,
-            "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.5568862275449101,
-            "MA accuracy": 0.5269461077844312,
-            "Majority baseline": 0.4431137724550898,
-            "Lift vs baseline": 0.11377245508982031
-          },
-          {
-            "Horizon": "20D",
-            "OOS observations": 40,
-            "Evaluation windows": 65,
-            "Coverage": 0.6153846153846154,
-            "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.575,
-            "MA accuracy": 0.55,
-            "Majority baseline": 0.425,
-            "Lift vs baseline": 0.14999999999999997
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "NZD/USD",
-      "base": "NZD",
-      "quote": "USD",
-      "asset_class": "FX",
-      "price": 0.5348737239837646,
-      "live_price": 0.5348737239837646,
-      "live_price_at": "2026-12-30T22:00:00+00:00",
-      "price_basis": "Spot",
-      "price_note": "Yahoo Finance end-of-day market price",
-      "decimals": 5,
-      "score": -33.6,
-      "bias": "Bullish",
-      "confidence": "Moderate",
-      "probabilities": {
-        "Bullish": 0.4775,
-        "Range/neutral": 0.1561,
-        "Bearish": 0.3665
-      },
-      "sample_size": 120,
-      "quality": {
-        "grade": "C",
-        "completeness": 0.75,
-        "last_price": "2026-12-30T00:00:00",
-        "price_age_days": 0,
-        "stale_inputs": [
-          "base yield"
-        ]
-      },
-      "market": {
-        "yield_spread": -0.29000000000000004,
-        "macro_label": "10Y yield spread",
-        "volatility": 0.09420714184523096,
-        "regime": "Trending",
-        "support20": 0.5315812230110168,
-        "resistance20": 0.5438417792320251,
-        "atr20": 0.002534833550453198,
-        "driver": "Global risk proxy"
-      },
-      "model": {
-        "thesis": "RBNZ\u2013Fed spread, global risk appetite and commodity-sensitive growth",
-        "price_note": "Yahoo Finance end-of-day market price",
-        "audit": [
-          {
-            "name": "Trend",
-            "contribution": -19.69187600252809
-          },
-          {
-            "name": "Cross-asset driver",
-            "contribution": -4.843813209939575
-          },
-          {
-            "name": "Momentum",
-            "contribution": -4.794556934068725
-          },
-          {
-            "name": "RSI",
-            "contribution": -4.243117602746431
-          },
-          {
-            "name": "Rate differential",
-            "contribution": 0.0
-          },
-          {
-            "name": "Rate impulse",
-            "contribution": 0.0
-          },
-          {
-            "name": "Policy overlay",
-            "contribution": 0.0
-          }
-        ]
-      },
-      "history": [
-        {
-          "date": "2026-07-15T00:00:00",
-          "close": 0.5813513994216919,
-          "ema_fast": 0.5740148623514432,
-          "ema_slow": 0.5782530904417974,
-          "score": -14.55060421520805
-        },
-        {
-          "date": "2026-07-16T00:00:00",
-          "close": 0.5847799181938171,
-          "ema_fast": 0.5750401057650025,
-          "ema_slow": 0.5785090444712884,
-          "score": -16.601039032622786
-        },
-        {
-          "date": "2026-07-17T00:00:00",
-          "close": 0.5841804146766663,
-          "ema_fast": 0.5759106113756371,
-          "ema_slow": 0.5787314511460091,
-          "score": -16.59341620887059
-        },
-        {
-          "date": "2026-07-20T00:00:00",
-          "close": 0.5839995741844177,
-          "ema_fast": 0.5766809887859972,
-          "ema_slow": 0.5789380442063389,
-          "score": -16.668618741791008
-        },
-        {
-          "date": "2026-07-21T00:00:00",
-          "close": 0.5852916240692139,
-          "ema_fast": 0.5775010492891607,
-          "ema_slow": 0.5791872042009615,
-          "score": -6.773698510402318
-        },
-        {
-          "date": "2026-07-22T00:00:00",
-          "close": 0.5826215744018555,
-          "ema_fast": 0.5779887183475125,
-          "ema_slow": 0.5793218853853104,
-          "score": -11.7684728572939
-        },
-        {
-          "date": "2026-07-23T00:00:00",
-          "close": 0.581429123878479,
-          "ema_fast": 0.5783163760171284,
-          "ema_slow": 0.5794045221889641,
-          "score": -18.842515999625935
-        },
-        {
-          "date": "2026-07-24T00:00:00",
-          "close": 0.5774105191230774,
-          "ema_fast": 0.5782301039319807,
-          "ema_slow": 0.5793263259903019,
-          "score": -22.65333741831548
-        },
-        {
-          "date": "2026-07-27T00:00:00",
-          "close": 0.5798513293266296,
-          "ema_fast": 0.5783845063505187,
-          "ema_slow": 0.5793469143564324,
-          "score": -21.33070392452015
-        },
-        {
-          "date": "2026-07-28T00:00:00",
-          "close": 0.5770406723022461,
-          "ema_fast": 0.5782565221554451,
-          "ema_slow": 0.5792564734915624,
-          "score": -22.556973875472806
-        },
-        {
-          "date": "2026-07-29T00:00:00",
-          "close": 0.5782185196876526,
-          "ema_fast": 0.5782529028727982,
-          "ema_slow": 0.5792157694208209,
-          "score": -32.225187505624234
-        },
-        {
-          "date": "2026-07-30T00:00:00",
-          "close": 0.5802584886550903,
-          "ema_fast": 0.5784439110425402,
-          "ema_slow": 0.5792566603711844,
-          "score": -24.989841202919887
-        },
-        {
-          "date": "2026-07-31T00:00:00",
-          "close": 0.5875406265258789,
-          "ema_fast": 0.5793102648980963,
-          "ema_slow": 0.5795815217890156,
-          "score": -18.71534121599296
-        },
-        {
-          "date": "2026-08-03T00:00:00",
-          "close": 0.5898382663726807,
-          "ema_fast": 0.5803129317051996,
-          "ema_slow": 0.5799837470668063,
-          "score": -5.323294446402878
-        },
-        {
-          "date": "2026-08-04T00:00:00",
-          "close": 0.5866995453834534,
-          "ema_fast": 0.5809211806269381,
-          "ema_slow": 0.5802471117066749,
-          "score": 10.238528759067991
-        },
-        {
-          "date": "2026-08-05T00:00:00",
-          "close": 0.5876303911209106,
-          "ema_fast": 0.5815601530549355,
-          "ema_slow": 0.5805366520758606,
-          "score": 13.342955427593264
-        },
-        {
-          "date": "2026-08-06T00:00:00",
-          "close": 0.5887513160705566,
-          "ema_fast": 0.5822450257230899,
-          "ema_slow": 0.5808587957619271,
-          "score": 3.8935640342064834
-        },
-        {
-          "date": "2026-08-07T00:00:00",
-          "close": 0.5868303775787354,
-          "ema_fast": 0.582681725899818,
-          "ema_slow": 0.5810929754410177,
-          "score": 5.653419344176303
-        },
-        {
-          "date": "2026-08-10T00:00:00",
-          "close": 0.5887998342514038,
-          "ema_fast": 0.5832644028856834,
-          "ema_slow": 0.5813952051982877,
-          "score": 6.631862498295665
-        },
-        {
-          "date": "2026-08-11T00:00:00",
-          "close": 0.5888206362724304,
-          "ema_fast": 0.5837935679701355,
-          "ema_slow": 0.5816863985737443,
-          "score": 4.8779218033676575
-        },
-        {
-          "date": "2026-08-12T00:00:00",
-          "close": 0.5880000591278076,
-          "ema_fast": 0.584194186175628,
-          "ema_slow": 0.5819339931052762,
-          "score": 2.5423453450289486
-        },
-        {
-          "date": "2026-08-13T00:00:00",
-          "close": 0.5861115455627441,
-          "ema_fast": 0.5843767918315438,
-          "ema_slow": 0.5820978186918436,
-          "score": 8.189962675429712
-        },
-        {
-          "date": "2026-08-14T00:00:00",
-          "close": 0.5854492783546448,
-          "ema_fast": 0.5844789334051724,
-          "ema_slow": 0.5822292484825417,
-          "score": 4.910601966004632
-        },
-        {
-          "date": "2026-08-17T00:00:00",
-          "close": 0.5890911817550659,
-          "ema_fast": 0.5849181951527813,
-          "ema_slow": 0.5824983439049936,
-          "score": 6.487146847754362
-        },
-        {
-          "date": "2026-08-18T00:00:00",
-          "close": 0.5905907154083252,
-          "ema_fast": 0.5854584351771188,
-          "ema_slow": 0.582815691807085,
-          "score": 3.8035077026832895
-        },
-        {
-          "date": "2026-08-19T00:00:00",
-          "close": 0.5872901082038879,
-          "ema_fast": 0.5856328802272873,
-          "ema_slow": 0.5829911591167636,
-          "score": 8.748883662666259
-        },
-        {
-          "date": "2026-08-20T00:00:00",
-          "close": 0.5935810208320618,
-          "ema_fast": 0.5863898459991707,
-          "ema_slow": 0.5834064478114812,
-          "score": 14.392608401454535
-        },
-        {
-          "date": "2026-08-21T00:00:00",
-          "close": 0.5954011082649231,
-          "ema_fast": 0.5872480614530519,
-          "ema_slow": 0.5838768266527927,
-          "score": 14.861055598210687
-        },
-        {
-          "date": "2026-08-24T00:00:00",
-          "close": 0.5977500677108765,
-          "ema_fast": 0.5882482525252257,
-          "ema_slow": 0.5844208753217371,
-          "score": 17.034901152007336
-        },
-        {
-          "date": "2026-08-25T00:00:00",
-          "close": 0.5966017842292786,
-          "ema_fast": 0.5890438269732308,
-          "ema_slow": 0.5848985580239937,
-          "score": 22.454938183253038
-        },
-        {
-          "date": "2026-08-26T00:00:00",
-          "close": 0.5976000428199768,
-          "ema_fast": 0.5898587046729209,
-          "ema_slow": 0.5853966554669735,
-          "score": 27.50748571878174
-        },
-        {
-          "date": "2026-08-27T00:00:00",
-          "close": 0.5948415398597717,
-          "ema_fast": 0.590333260405002,
-          "ema_slow": 0.5857670430902205,
-          "score": 21.375704276827847
-        },
-        {
-          "date": "2026-08-28T00:00:00",
-          "close": 0.5954897403717041,
-          "ema_fast": 0.5908243537351642,
-          "ema_slow": 0.5861483253365533,
-          "score": 12.834378150815034
-        },
-        {
-          "date": "2026-08-31T00:00:00",
-          "close": 0.5919997096061707,
-          "ema_fast": 0.5909362923895457,
-          "ema_slow": 0.5863777913863423,
-          "score": -5.00703321916237
-        },
-        {
-          "date": "2026-09-01T00:00:00",
-          "close": 0.5922310948371887,
-          "ema_fast": 0.5910596069083688,
-          "ema_slow": 0.5866073326981401,
-          "score": 3.748933146196629
-        },
-        {
-          "date": "2026-09-02T00:00:00",
-          "close": 0.5895600914955139,
-          "ema_fast": 0.5909167959166682,
-          "ema_slow": 0.5867231271607822,
-          "score": 1.3239272976754322
-        },
-        {
-          "date": "2026-09-03T00:00:00",
-          "close": 0.5851101279258728,
-          "ema_fast": 0.5903637799175449,
-          "ema_slow": 0.586659872288825,
-          "score": 2.852463368828891
-        },
-        {
-          "date": "2026-09-04T00:00:00",
-          "close": 0.5885607600212097,
-          "ema_fast": 0.5901920637369416,
-          "ema_slow": 0.5867344169057813,
-          "score": 1.805170792222417
-        },
-        {
-          "date": "2026-09-07T00:00:00",
-          "close": 0.5882906913757324,
-          "ema_fast": 0.5900109806549216,
-          "ema_slow": 0.586795447277152,
-          "score": 1.9964645840896988
-        },
-        {
-          "date": "2026-09-08T00:00:00",
-          "close": 0.5882802605628967,
-          "ema_fast": 0.5898461501699669,
-          "ema_slow": 0.586853675249142,
-          "score": -1.9680410856191157
-        },
-        {
-          "date": "2026-09-09T00:00:00",
-          "close": 0.585871160030365,
-          "ema_fast": 0.5894675796804809,
-          "ema_slow": 0.5868151452405626,
-          "score": -11.200392359784876
-        },
-        {
-          "date": "2026-09-10T00:00:00",
-          "close": 0.584480881690979,
-          "ema_fast": 0.5889926560624331,
-          "ema_slow": 0.5867236054935201,
-          "score": -28.199104984332926
-        },
-        {
-          "date": "2026-09-11T00:00:00",
-          "close": 0.580561637878418,
-          "ema_fast": 0.5881897019496697,
-          "ema_slow": 0.5864819597046925,
-          "score": -29.56074219471405
-        },
-        {
-          "date": "2026-09-14T00:00:00",
-          "close": 0.5811993479728699,
-          "ema_fast": 0.5875239539518793,
-          "ema_slow": 0.5862747984603073,
-          "score": -31.08507295797002
-        },
-        {
-          "date": "2026-09-15T00:00:00",
-          "close": 0.5778610110282898,
-          "ema_fast": 0.5866036736734422,
-          "ema_slow": 0.5859448460119929,
-          "score": -37.11592733960033
-        },
-        {
-          "date": "2026-09-16T00:00:00",
-          "close": 0.5751291513442993,
-          "ema_fast": 0.5855108620230477,
-          "ema_slow": 0.5855207011230638,
-          "score": -42.9938373002313
-        },
-        {
-          "date": "2026-09-17T00:00:00",
-          "close": 0.5719907283782959,
-          "ema_fast": 0.584223230247357,
-          "ema_slow": 0.5849901139566023,
-          "score": -36.13859864255987
-        },
-        {
-          "date": "2026-09-18T00:00:00",
-          "close": 0.572819709777832,
-          "ema_fast": 0.5831371806788308,
-          "ema_slow": 0.5845128432044936,
-          "score": -42.31005764571281
-        },
-        {
-          "date": "2026-09-21T00:00:00",
-          "close": 0.572300136089325,
-          "ema_fast": 0.582105081194116,
-          "ema_slow": 0.5840339135137026,
-          "score": -35.25140602107979
-        },
-        {
-          "date": "2026-09-22T00:00:00",
-          "close": 0.5711609125137329,
-          "ema_fast": 0.5810627794150318,
-          "ema_slow": 0.5835290899450765,
-          "score": -39.55683398076143
-        },
-        {
-          "date": "2026-09-23T00:00:00",
-          "close": 0.5724491477012634,
-          "ema_fast": 0.58024243353753,
-          "ema_slow": 0.5830945824061035,
-          "score": -50.63873924001595
-        },
-        {
-          "date": "2026-09-24T00:00:00",
-          "close": 0.5674499273300171,
-          "ema_fast": 0.5790240996130049,
-          "ema_slow": 0.5824810665207667,
-          "score": -57.80048567254029
-        },
-        {
-          "date": "2026-09-25T00:00:00",
-          "close": 0.565690815448761,
-          "ema_fast": 0.5777542630259341,
-          "ema_slow": 0.5818226253022567,
-          "score": -55.43923140843346
-        },
-        {
-          "date": "2026-09-28T00:00:00",
-          "close": 0.565140962600708,
-          "ema_fast": 0.5765529963187698,
-          "ema_slow": 0.5811684424512156,
-          "score": -59.1345895316993
-        },
-        {
-          "date": "2026-09-29T00:00:00",
-          "close": 0.5663508176803589,
-          "ema_fast": 0.5755813602579687,
-          "ema_slow": 0.5805873591268683,
-          "score": -59.57939501048618
-        },
-        {
-          "date": "2026-09-30T00:00:00",
-          "close": 0.5640794038772583,
-          "ema_fast": 0.5744859358407581,
-          "ema_slow": 0.5799399883327659,
-          "score": -63.389558241587906
-        },
-        {
-          "date": "2026-10-01T00:00:00",
-          "close": 0.5634787082672119,
-          "ema_fast": 0.5734376284528014,
-          "ema_slow": 0.5792944479380383,
-          "score": -68.76026200794563
-        },
-        {
-          "date": "2026-10-02T00:00:00",
-          "close": 0.560180127620697,
-          "ema_fast": 0.5721750093259343,
-          "ema_slow": 0.578544866749123,
-          "score": -68.61229566921506
-        },
-        {
-          "date": "2026-10-05T00:00:00",
-          "close": 0.5617314577102661,
-          "ema_fast": 0.5711803853625375,
-          "ema_slow": 0.5778855173750502,
-          "score": -66.34662727958795
-        },
-        {
-          "date": "2026-10-06T00:00:00",
-          "close": 0.5598602890968323,
-          "ema_fast": 0.5701022809562798,
-          "ema_slow": 0.5771786456778653,
-          "score": -61.95154723264266
-        },
-        {
-          "date": "2026-10-07T00:00:00",
-          "close": 0.5624012351036072,
-          "ema_fast": 0.5693688480179301,
-          "ema_slow": 0.5765991393808355,
-          "score": -59.03455482297538
-        },
-        {
-          "date": "2026-10-08T00:00:00",
-          "close": 0.5601205229759216,
-          "ema_fast": 0.5684880551567865,
-          "ema_slow": 0.5759529191296625,
-          "score": -55.894069627505566
-        },
-        {
-          "date": "2026-10-09T00:00:00",
-          "close": 0.5604690313339233,
-          "ema_fast": 0.567724338602228,
-          "ema_slow": 0.5753457078435551,
-          "score": -56.12914545801797
-        },
-        {
-          "date": "2026-10-12T00:00:00",
-          "close": 0.5615295767784119,
-          "ema_fast": 0.5671343612856741,
-          "ema_slow": 0.574803898782177,
-          "score": -53.746669065161484
-        },
-        {
-          "date": "2026-10-13T00:00:00",
-          "close": 0.5586901307106018,
-          "ema_fast": 0.5663301488499529,
-          "ema_slow": 0.574171986308782,
-          "score": -50.739177471822885
-        },
-        {
-          "date": "2026-10-14T00:00:00",
-          "close": 0.5614413619041443,
-          "ema_fast": 0.5658645500932092,
-          "ema_slow": 0.573672746136051,
-          "score": -48.505007942579645
-        },
-        {
-          "date": "2026-10-15T00:00:00",
-          "close": 0.561019241809845,
-          "ema_fast": 0.5654030921614603,
-          "ema_slow": 0.5731765302801214,
-          "score": -47.11912667387791
-        },
-        {
-          "date": "2026-10-16T00:00:00",
-          "close": 0.5621293783187866,
-          "ema_fast": 0.5650913098907295,
-          "ema_slow": 0.5727433086345789,
-          "score": -48.382532377108376
-        },
-        {
-          "date": "2026-10-19T00:00:00",
-          "close": 0.5658989548683167,
-          "ema_fast": 0.5651682284600236,
-          "ema_slow": 0.5724749026045295,
-          "score": -51.21387816771314
-        },
-        {
-          "date": "2026-10-20T00:00:00",
-          "close": 0.5665799379348755,
-          "ema_fast": 0.565302676981438,
-          "ema_slow": 0.5722437275194451,
-          "score": -46.269255518760396
-        },
-        {
-          "date": "2026-10-21T00:00:00",
-          "close": 0.5677798390388489,
-          "ema_fast": 0.5655385971773819,
-          "ema_slow": 0.5720686730692256,
-          "score": -36.032290943966565
-        },
-        {
-          "date": "2026-10-22T00:00:00",
-          "close": 0.5704994797706604,
-          "ema_fast": 0.5660110621862656,
-          "ema_slow": 0.5720071360771251,
-          "score": -19.273349721574327
-        },
-        {
-          "date": "2026-10-23T00:00:00",
-          "close": 0.5684999823570251,
-          "ema_fast": 0.5662481022025284,
-          "ema_slow": 0.5718696006371211,
-          "score": -24.567392078384955
-        },
-        {
-          "date": "2026-10-26T00:00:00",
-          "close": 0.5701807141304016,
-          "ema_fast": 0.5666226366718496,
-          "ema_slow": 0.5718033697937204,
-          "score": -15.43002109692901
-        },
-        {
-          "date": "2026-10-27T00:00:00",
-          "close": 0.5687990784645081,
-          "ema_fast": 0.566829916842579,
-          "ema_slow": 0.5716855544474768,
-          "score": -13.567526843704254
-        },
-        {
-          "date": "2026-10-28T00:00:00",
-          "close": 0.5680201053619385,
-          "ema_fast": 0.5669432681301371,
-          "ema_slow": 0.5715418113460832,
-          "score": -14.632787464791974
-        },
-        {
-          "date": "2026-10-29T00:00:00",
-          "close": 0.5629014372825623,
-          "ema_fast": 0.5665583318589394,
-          "ema_slow": 0.5712029731475137,
-          "score": -19.617296484343512
-        },
-        {
-          "date": "2026-10-30T00:00:00",
-          "close": 0.5631994009017944,
-          "ema_fast": 0.5662384336725447,
-          "ema_slow": 0.5708891075692503,
-          "score": -22.659741439203465
-        },
-        {
-          "date": "2026-11-02T00:00:00",
-          "close": 0.5624898076057434,
-          "ema_fast": 0.5658814216661827,
-          "ema_slow": 0.5705597232569559,
-          "score": -39.690970418816356
-        },
-        {
-          "date": "2026-11-03T00:00:00",
-          "close": 0.5619101524353027,
-          "ema_fast": 0.5655032055489561,
-          "ema_slow": 0.5702205244012049,
-          "score": -42.83419328967642
-        },
-        {
-          "date": "2026-11-04T00:00:00",
-          "close": 0.5593091249465942,
-          "ema_fast": 0.5649132931106359,
-          "ema_slow": 0.569792626383377,
-          "score": -39.16824421864055
-        },
-        {
-          "date": "2026-11-05T00:00:00",
-          "close": 0.5624392032623291,
-          "ema_fast": 0.5646776655060353,
-          "ema_slow": 0.5695042568492183,
-          "score": -39.17016179746672
-        },
-        {
-          "date": "2026-11-06T00:00:00",
-          "close": 0.5595595240592957,
-          "ema_fast": 0.5641902234634886,
-          "ema_slow": 0.5691142673280449,
-          "score": -43.45330597561243
-        },
-        {
-          "date": "2026-11-09T00:00:00",
-          "close": 0.5558396577835083,
-          "ema_fast": 0.5633949314939667,
-          "ema_slow": 0.5685936944047297,
-          "score": -45.276241988653915
-        },
-        {
-          "date": "2026-11-10T00:00:00",
-          "close": 0.5635104179382324,
-          "ema_fast": 0.5634059302029444,
-          "ema_slow": 0.568394350229573,
-          "score": -42.08005186048961
-        },
-        {
-          "date": "2026-11-11T00:00:00",
-          "close": 0.5606984496116638,
-          "ema_fast": 0.5631480749085367,
-          "ema_slow": 0.5680925502053412,
-          "score": -41.172368960977415
-        },
-        {
-          "date": "2026-11-12T00:00:00",
-          "close": 0.5563777685165405,
-          "ema_fast": 0.5625032838235847,
-          "ema_slow": 0.5676331470018589,
-          "score": -54.32364134483063
-        },
-        {
-          "date": "2026-11-13T00:00:00",
-          "close": 0.5544804930686951,
-          "ema_fast": 0.5617392085135953,
-          "ema_slow": 0.5671173566515387,
-          "score": -56.15043689405027
-        },
-        {
-          "date": "2026-11-16T00:00:00",
-          "close": 0.5528282523155212,
-          "ema_fast": 0.5608905460185406,
-          "ema_slow": 0.5665569996187537,
-          "score": -67.05944704784814
-        },
-        {
-          "date": "2026-11-17T00:00:00",
-          "close": 0.5501003861427307,
-          "ema_fast": 0.5598629117446539,
-          "ema_slow": 0.5659116422275371,
-          "score": -71.51889880306169
-        },
-        {
-          "date": "2026-11-18T00:00:00",
-          "close": 0.5498070120811462,
-          "ema_fast": 0.558905207014796,
-          "ema_slow": 0.5652800881041493,
-          "score": -72.13997017390194
-        },
-        {
-          "date": "2026-11-19T00:00:00",
-          "close": 0.5488564372062683,
-          "ema_fast": 0.5579481813187458,
-          "ema_slow": 0.564636023363056,
-          "score": -76.56454159546347
-        },
-        {
-          "date": "2026-11-20T00:00:00",
-          "close": 0.5481434464454651,
-          "ema_fast": 0.5570143970451,
-          "ema_slow": 0.5639892556407975,
-          "score": -71.82624455325285
-        },
-        {
-          "date": "2026-11-23T00:00:00",
-          "close": 0.5476211309432983,
-          "ema_fast": 0.5561198002734999,
-          "ema_slow": 0.5633473683977583,
-          "score": -70.78453734177545
-        },
-        {
-          "date": "2026-11-24T00:00:00",
-          "close": 0.5450512170791626,
-          "ema_fast": 0.5550656494930869,
-          "ema_slow": 0.5626298722676173,
-          "score": -72.27540469159283
-        },
-        {
-          "date": "2026-11-25T00:00:00",
-          "close": 0.5477411150932312,
-          "ema_fast": 0.5543680747883388,
-          "ema_slow": 0.5620459994372493,
-          "score": -64.96076870713802
-        },
-        {
-          "date": "2026-11-26T00:00:00",
-          "close": 0.5485523343086243,
-          "ema_fast": 0.5538141947426518,
-          "ema_slow": 0.5615168360988719,
-          "score": -63.78258850918485
-        },
-        {
-          "date": "2026-11-27T00:00:00",
-          "close": 0.5470728874206543,
-          "ema_fast": 0.5531721654738901,
-          "ema_slow": 0.5609504067389418,
-          "score": -67.38983145600906
-        },
-        {
-          "date": "2026-11-30T00:00:00",
-          "close": 0.5462182760238647,
-          "ema_fast": 0.5525098902881734,
-          "ema_slow": 0.5603726761226643,
-          "score": -59.76108330834181
-        },
-        {
-          "date": "2026-12-01T00:00:00",
-          "close": 0.5428410172462463,
-          "ema_fast": 0.5515890452365613,
-          "ema_slow": 0.5596851600882949,
-          "score": -66.38178715486656
-        },
-        {
-          "date": "2026-12-02T00:00:00",
-          "close": 0.5414976477622986,
-          "ema_fast": 0.550627959762822,
-          "ema_slow": 0.5589719243108049,
-          "score": -71.37371145319179
-        },
-        {
-          "date": "2026-12-03T00:00:00",
-          "close": 0.5430915951728821,
-          "ema_fast": 0.5499102107542563,
-          "ema_slow": 0.5583491663053962,
-          "score": -60.15710392168423
-        },
-        {
-          "date": "2026-12-04T00:00:00",
-          "close": 0.5389295816421509,
-          "ema_fast": 0.5488644365531034,
-          "ema_slow": 0.5575876139656611,
-          "score": -64.04240870338211
-        },
-        {
-          "date": "2026-12-07T00:00:00",
-          "close": 0.5378484129905701,
-          "ema_fast": 0.5478152914519098,
-          "ema_slow": 0.5568135276529125,
-          "score": -70.69155124634278
-        },
-        {
-          "date": "2026-12-08T00:00:00",
-          "close": 0.5399422645568848,
-          "ema_fast": 0.5470654793666693,
-          "ema_slow": 0.556151909492284,
-          "score": -67.7925571832343
-        },
-        {
-          "date": "2026-12-09T00:00:00",
-          "close": 0.5413218140602112,
-          "ema_fast": 0.5465184636231971,
-          "ema_slow": 0.5555703371223988,
-          "score": -62.34557763742093
-        },
-        {
-          "date": "2026-12-10T00:00:00",
-          "close": 0.5438417792320251,
-          "ema_fast": 0.5462635413002284,
-          "ema_slow": 0.5551103936757175,
-          "score": -57.83558165299591
-        },
-        {
-          "date": "2026-12-11T00:00:00",
-          "close": 0.5349195599555969,
-          "ema_fast": 0.5451831621245492,
-          "ema_slow": 0.5543185962749285,
-          "score": -58.78234018026828
-        },
-        {
-          "date": "2026-12-14T00:00:00",
-          "close": 0.53879314661026,
-          "ema_fast": 0.5445745892184264,
-          "ema_slow": 0.5537097551116081,
-          "score": -53.394487645744846
-        },
-        {
-          "date": "2026-12-15T00:00:00",
-          "close": 0.5349109768867493,
-          "ema_fast": 0.543654245186838,
-          "ema_slow": 0.552972548122398,
-          "score": -54.102018148263646
-        },
-        {
-          "date": "2026-12-16T00:00:00",
-          "close": 0.5360924005508423,
-          "ema_fast": 0.5429340695072193,
-          "ema_slow": 0.5523105815509645,
-          "score": -55.746401551729015
-        },
-        {
-          "date": "2026-12-17T00:00:00",
-          "close": 0.5315812230110168,
-          "ema_fast": 0.5418528460313905,
-          "ema_slow": 0.5514976655297901,
-          "score": -36.587199286287714
-        },
-        {
-          "date": "2026-12-18T00:00:00",
-          "close": 0.5347393751144409,
-          "ema_fast": 0.5411753726107287,
-          "ema_slow": 0.5508404776703646,
-          "score": -19.389271974685283
-        },
-        {
-          "date": "2026-12-21T00:00:00",
-          "close": 0.5358299016952515,
-          "ema_fast": 0.540666280142588,
-          "ema_slow": 0.5502518276321249,
-          "score": -28.32208693419053
-        },
-        {
-          "date": "2026-12-22T00:00:00",
-          "close": 0.5372704267501831,
-          "ema_fast": 0.5403428655337875,
-          "ema_slow": 0.549742753087735,
-          "score": -25.025301916065178
-        },
-        {
-          "date": "2026-12-23T00:00:00",
-          "close": 0.5390021800994873,
-          "ema_fast": 0.5402151812067113,
-          "ema_slow": 0.5493215541470194,
-          "score": -20.844800750929757
-        },
-        {
-          "date": "2026-12-24T00:00:00",
-          "close": 0.5377211570739746,
-          "ema_fast": 0.5399776550988316,
-          "ema_slow": 0.5488666366147432,
-          "score": -20.476788566176644
-        },
-        {
-          "date": "2026-12-28T00:00:00",
-          "close": 0.5390225648880005,
-          "ema_fast": 0.5398866941263715,
-          "ema_slow": 0.5484805945862434,
-          "score": -23.07793698592112
-        },
-        {
-          "date": "2026-12-29T00:00:00",
-          "close": 0.5382218360900879,
-          "ema_fast": 0.539728136218154,
-          "ema_slow": 0.5480782903314922,
-          "score": -26.611603058023018
-        },
-        {
-          "date": "2026-12-30T00:00:00",
-          "close": 0.5348737239837646,
-          "ema_fast": 0.5392658112434502,
-          "ema_slow": 0.5475604642002089,
-          "score": -33.57336374928282
-        }
-      ],
-      "events": {
-        "risk": {
-          "level": "Unknown",
-          "next_event": null,
-          "hours": null,
-          "count_24h": 0
-        },
-        "upcoming": []
-      },
-      "news": [
-        {
-          "source": "Federal Reserve",
-          "currency": "USD",
-          "headline": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-          "published_at": "2026-12-30T19:00:00+00:00"
-        },
-        {
-          "source": "Federal Reserve",
-          "currency": "USD",
-          "headline": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
-          "published_at": "2026-12-29T19:00:00+00:00"
-        },
-        {
-          "source": "Federal Reserve",
-          "currency": "USD",
-          "headline": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-          "published_at": "2026-12-21T21:00:00+00:00"
-        },
-        {
-          "source": "Federal Reserve",
-          "currency": "USD",
-          "headline": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-          "published_at": "2026-12-17T20:30:00+00:00"
-        }
-      ],
-      "positioning": {
-        "available": true,
-        "base": {
-          "currency": "NZD",
-          "available": true,
-          "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
-          "leveraged_change": 3298.0,
-          "open_interest_change": 4844.0,
-          "history_observations": 156,
-          "leveraged_net": -16754.0,
-          "asset_manager_net": -40010.0,
-          "percentile_3y": 0.21794871794871795,
-          "zscore_3y": -0.8670560230693565,
-          "crowding": "Balanced",
-          "stale": false,
-          "report": "CFTC Traders in Financial Futures",
-          "speculative_label": "Leveraged funds",
-          "intermediary_label": "Asset managers",
-          "open_interest": 134218.0
-        },
-        "quote": {
-          "currency": "USD",
-          "available": true,
-          "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
-          "leveraged_change": -1008.0,
-          "open_interest_change": -806.0,
-          "history_observations": 156,
-          "leveraged_net": 4885.0,
-          "asset_manager_net": 19223.0,
-          "percentile_3y": 0.8205128205128205,
-          "zscore_3y": 0.7447239699978854,
-          "crowding": "Balanced",
-          "stale": false,
-          "report": "CFTC Traders in Financial Futures",
-          "speculative_label": "Leveraged funds",
-          "intermediary_label": "Asset managers",
-          "open_interest": 49537.0
-        },
-        "relative_percentile": -0.6025641025641025,
-        "warning": "",
-        "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
-        "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-30T22:01:49.408603+00:00",
-        "provider_message": ""
-      },
-      "validation": {
-        "methodology_version": "2-purged",
-        "limitations": [
-          "Macro observations are not release-vintage data; historical results are not fully point-in-time.",
-          "Directional accuracy is not a CFD strategy return after broker costs."
-        ],
-        "walk_forward": {
-          "OOS directional accuracy": 0.5100755667506297,
-          "OOS observations": 794.0
-        },
-        "horizons": [
-          {
-            "Horizon": "1D",
-            "OOS observations": 859,
-            "Evaluation windows": 1316,
-            "Coverage": 0.6527355623100304,
-            "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.5075669383003493,
-            "MA accuracy": 0.509895227008149,
-            "Majority baseline": 0.47613504074505236,
-            "Lift vs baseline": 0.031431897555296906
+            "Lift vs baseline": -0.007211538461538547
           },
           {
             "Horizon": "5D",
@@ -5281,21 +4233,21 @@
             "Evaluation windows": 263,
             "Coverage": 0.6197718631178707,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.5214723926380368,
-            "MA accuracy": 0.5153374233128835,
-            "Majority baseline": 0.5521472392638037,
-            "Lift vs baseline": -0.030674846625766916
+            "Model accuracy": 0.5276073619631901,
+            "MA accuracy": 0.49693251533742333,
+            "Majority baseline": 0.4539877300613497,
+            "Lift vs baseline": 0.07361963190184045
           },
           {
             "Horizon": "20D",
-            "OOS observations": 41,
+            "OOS observations": 37,
             "Evaluation windows": 65,
-            "Coverage": 0.6307692307692307,
+            "Coverage": 0.5692307692307692,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.34146341463414637,
-            "MA accuracy": 0.36585365853658536,
-            "Majority baseline": 0.43902439024390244,
-            "Lift vs baseline": -0.09756097560975607
+            "Model accuracy": 0.5675675675675675,
+            "MA accuracy": 0.5675675675675675,
+            "Majority baseline": 0.43243243243243246,
+            "Lift vs baseline": 0.1351351351351351
           }
         ]
       }
@@ -5305,25 +4257,25 @@
       "base": "AUD",
       "quote": "USD",
       "asset_class": "FX",
-      "price": 0.6481301784515381,
-      "live_price": 0.6481301784515381,
-      "live_price_at": "2026-12-30T22:00:00+00:00",
+      "price": 0.6481721997261047,
+      "live_price": 0.6481721997261047,
+      "live_price_at": "2026-12-31T02:00:00+00:00",
       "price_basis": "Spot",
       "price_note": "Yahoo Finance end-of-day market price",
       "decimals": 5,
-      "score": -32.7,
+      "score": -34.4,
       "bias": "Bearish",
-      "confidence": "Moderate",
+      "confidence": "Low",
       "probabilities": {
-        "Bullish": 0.3571,
-        "Range/neutral": 0.2082,
-        "Bearish": 0.4347
+        "Bullish": 0.3957,
+        "Range/neutral": 0.1999,
+        "Bearish": 0.4044
       },
       "sample_size": 120,
       "quality": {
         "grade": "C",
         "completeness": 0.75,
-        "last_price": "2026-12-30T00:00:00",
+        "last_price": "2026-12-31T00:00:00",
         "price_age_days": 0,
         "stale_inputs": [
           "base yield"
@@ -5332,11 +4284,11 @@
       "market": {
         "yield_spread": -0.07699999999999996,
         "macro_label": "10Y yield spread",
-        "volatility": 0.09036514298408006,
+        "volatility": 0.08905525656564085,
         "regime": "Trending",
         "support20": 0.639210045337677,
         "resistance20": 0.6635801792144775,
-        "atr20": 0.0026748627424240264,
+        "atr20": 0.0026267707347870017,
         "driver": "Copper"
       },
       "model": {
@@ -5345,19 +4297,19 @@
         "audit": [
           {
             "name": "Trend",
-            "contribution": -20.82778252568561
+            "contribution": -20.714406234118535
           },
           {
             "name": "Momentum",
-            "contribution": -5.963151641534512
+            "contribution": -6.307743873192264
           },
           {
             "name": "RSI",
-            "contribution": -4.975436485975613
+            "contribution": -4.990331488213053
           },
           {
             "name": "Cross-asset driver",
-            "contribution": -0.8888606567515931
+            "contribution": -2.379162856427179
           },
           {
             "name": "Rate differential",
@@ -5374,13 +4326,6 @@
         ]
       },
       "history": [
-        {
-          "date": "2026-07-15T00:00:00",
-          "close": 0.6976497769355774,
-          "ema_fast": 0.6958015351779875,
-          "ema_slow": 0.7012633034098601,
-          "score": -22.092704771894105
-        },
         {
           "date": "2026-07-16T00:00:00",
           "close": 0.7008101344108582,
@@ -6209,10 +5154,17 @@
         },
         {
           "date": "2026-12-30T00:00:00",
-          "close": 0.6481301784515381,
-          "ema_fast": 0.6534277268379111,
-          "ema_slow": 0.6672480877407527,
-          "score": -32.65523130994733
+          "close": 0.6495299339294434,
+          "ema_fast": 0.6535610368834258,
+          "ema_slow": 0.6673029801124353,
+          "score": -29.86118928953442
+        },
+        {
+          "date": "2026-12-31T00:00:00",
+          "close": 0.6481721997261047,
+          "ema_fast": 0.6530478142970142,
+          "ema_slow": 0.6665527534306185,
+          "score": -34.39164445195103
         }
       ],
       "events": {
@@ -6260,7 +5212,7 @@
           "currency": "AUD",
           "available": true,
           "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
+          "age_days": 3,
           "leveraged_change": 1251.0,
           "open_interest_change": -5373.0,
           "history_observations": 156,
@@ -6279,7 +5231,7 @@
           "currency": "USD",
           "available": true,
           "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
+          "age_days": 3,
           "leveraged_change": -1008.0,
           "open_interest_change": -806.0,
           "history_observations": 156,
@@ -6298,7 +5250,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-30T22:01:49.408603+00:00",
+        "fetched_at": "2026-12-31T02:36:11.935255+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -6308,7 +5260,7 @@
           "Directional accuracy is not a CFD strategy return after broker costs."
         ],
         "walk_forward": {
-          "OOS directional accuracy": 0.5133333333333333,
+          "OOS directional accuracy": 0.5146666666666667,
           "OOS observations": 750.0
         },
         "horizons": [
@@ -6318,94 +5270,94 @@
             "Evaluation windows": 1316,
             "Coverage": 0.6299392097264438,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.5078407720144753,
-            "MA accuracy": 0.49336550060313633,
-            "Majority baseline": 0.49939686369119424,
-            "Lift vs baseline": 0.008443908323281069
+            "Model accuracy": 0.5090470446320868,
+            "MA accuracy": 0.4945717732207479,
+            "Majority baseline": 0.49819059107358266,
+            "Lift vs baseline": 0.010856453558504175
           },
           {
             "Horizon": "5D",
-            "OOS observations": 169,
+            "OOS observations": 168,
             "Evaluation windows": 263,
-            "Coverage": 0.6425855513307985,
+            "Coverage": 0.6387832699619772,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.46745562130177515,
-            "MA accuracy": 0.4911242603550296,
-            "Majority baseline": 0.5266272189349113,
-            "Lift vs baseline": -0.05917159763313612
+            "Model accuracy": 0.4880952380952381,
+            "MA accuracy": 0.47619047619047616,
+            "Majority baseline": 0.5238095238095238,
+            "Lift vs baseline": -0.035714285714285754
           },
           {
             "Horizon": "20D",
-            "OOS observations": 45,
+            "OOS observations": 43,
             "Evaluation windows": 65,
-            "Coverage": 0.6923076923076923,
+            "Coverage": 0.6615384615384615,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.4444444444444444,
-            "MA accuracy": 0.4444444444444444,
-            "Majority baseline": 0.4666666666666667,
-            "Lift vs baseline": -0.022222222222222254
+            "Model accuracy": 0.4186046511627907,
+            "MA accuracy": 0.4418604651162791,
+            "Majority baseline": 0.4186046511627907,
+            "Lift vs baseline": 0.0
           }
         ]
       }
     },
     {
-      "symbol": "USD/CAD",
-      "base": "USD",
-      "quote": "CAD",
+      "symbol": "NZD/USD",
+      "base": "NZD",
+      "quote": "USD",
       "asset_class": "FX",
-      "price": 1.4425599575042725,
-      "live_price": 1.4425599575042725,
-      "live_price_at": "2026-12-30T22:00:00+00:00",
+      "price": 0.5344164371490479,
+      "live_price": 0.5344164371490479,
+      "live_price_at": "2026-12-31T02:00:00+00:00",
       "price_basis": "Spot",
       "price_note": "Yahoo Finance end-of-day market price",
       "decimals": 5,
-      "score": 24.8,
-      "bias": "Bearish",
-      "confidence": "Low",
+      "score": -33.0,
+      "bias": "Bullish",
+      "confidence": "Moderate",
       "probabilities": {
-        "Bullish": 0.3822,
-        "Range/neutral": 0.1907,
-        "Bearish": 0.4271
+        "Bullish": 0.5073,
+        "Range/neutral": 0.1414,
+        "Bearish": 0.3514
       },
       "sample_size": 120,
       "quality": {
         "grade": "C",
         "completeness": 0.75,
-        "last_price": "2026-12-30T00:00:00",
+        "last_price": "2026-12-31T00:00:00",
         "price_age_days": 0,
         "stale_inputs": [
-          "quote yield"
+          "base yield"
         ]
       },
       "market": {
-        "yield_spread": 1.3470000000000004,
+        "yield_spread": -0.29000000000000004,
         "macro_label": "10Y yield spread",
-        "volatility": 0.05020177518446238,
-        "regime": "Range / transition",
-        "support20": 1.4229999780654907,
-        "resistance20": 1.4480799436569214,
-        "atr20": 0.003552991151809736,
-        "driver": "WTI crude oil"
+        "volatility": 0.09296662055876298,
+        "regime": "Trending",
+        "support20": 0.5315812230110168,
+        "resistance20": 0.5438417792320251,
+        "atr20": 0.002490529417991652,
+        "driver": "Global risk proxy"
       },
       "model": {
-        "thesis": "Fed\u2013BoC spread, Canadian growth and oil-linked terms of trade",
+        "thesis": "RBNZ\u2013Fed spread, global risk appetite and commodity-sensitive growth",
         "price_note": "Yahoo Finance end-of-day market price",
         "audit": [
           {
-            "name": "Cross-asset driver",
-            "contribution": 10.094830504221537
+            "name": "Trend",
+            "contribution": -19.573826011586235
           },
           {
-            "name": "Trend",
-            "contribution": 8.05629514799331
+            "name": "Cross-asset driver",
+            "contribution": -4.6928940054440265
           },
           {
             "name": "RSI",
-            "contribution": 4.27265134107577
+            "contribution": -4.449284879019105
           },
           {
             "name": "Momentum",
-            "contribution": 2.3861496710524452
+            "contribution": -4.296381014585891
           },
           {
             "name": "Rate differential",
@@ -6423,12 +5375,1053 @@
       },
       "history": [
         {
-          "date": "2026-07-15T00:00:00",
-          "close": 1.405150055885315,
-          "ema_fast": 1.4130726543937677,
-          "ema_slow": 1.401268104244693,
-          "score": 20.50399738821164
+          "date": "2026-07-16T00:00:00",
+          "close": 0.5847799181938171,
+          "ema_fast": 0.5750401057650025,
+          "ema_slow": 0.5785090444712884,
+          "score": -16.601039032622786
         },
+        {
+          "date": "2026-07-17T00:00:00",
+          "close": 0.5841804146766663,
+          "ema_fast": 0.5759106113756371,
+          "ema_slow": 0.5787314511460091,
+          "score": -16.59341620887059
+        },
+        {
+          "date": "2026-07-20T00:00:00",
+          "close": 0.5839995741844177,
+          "ema_fast": 0.5766809887859972,
+          "ema_slow": 0.5789380442063389,
+          "score": -16.668618741791008
+        },
+        {
+          "date": "2026-07-21T00:00:00",
+          "close": 0.5852916240692139,
+          "ema_fast": 0.5775010492891607,
+          "ema_slow": 0.5791872042009615,
+          "score": -6.773698510402318
+        },
+        {
+          "date": "2026-07-22T00:00:00",
+          "close": 0.5826215744018555,
+          "ema_fast": 0.5779887183475125,
+          "ema_slow": 0.5793218853853104,
+          "score": -11.7684728572939
+        },
+        {
+          "date": "2026-07-23T00:00:00",
+          "close": 0.581429123878479,
+          "ema_fast": 0.5783163760171284,
+          "ema_slow": 0.5794045221889641,
+          "score": -18.842515999625935
+        },
+        {
+          "date": "2026-07-24T00:00:00",
+          "close": 0.5774105191230774,
+          "ema_fast": 0.5782301039319807,
+          "ema_slow": 0.5793263259903019,
+          "score": -22.65333741831548
+        },
+        {
+          "date": "2026-07-27T00:00:00",
+          "close": 0.5798513293266296,
+          "ema_fast": 0.5783845063505187,
+          "ema_slow": 0.5793469143564324,
+          "score": -21.33070392452015
+        },
+        {
+          "date": "2026-07-28T00:00:00",
+          "close": 0.5770406723022461,
+          "ema_fast": 0.5782565221554451,
+          "ema_slow": 0.5792564734915624,
+          "score": -22.556973875472806
+        },
+        {
+          "date": "2026-07-29T00:00:00",
+          "close": 0.5782185196876526,
+          "ema_fast": 0.5782529028727982,
+          "ema_slow": 0.5792157694208209,
+          "score": -32.225187505624234
+        },
+        {
+          "date": "2026-07-30T00:00:00",
+          "close": 0.5802584886550903,
+          "ema_fast": 0.5784439110425402,
+          "ema_slow": 0.5792566603711844,
+          "score": -24.989841202919887
+        },
+        {
+          "date": "2026-07-31T00:00:00",
+          "close": 0.5875406265258789,
+          "ema_fast": 0.5793102648980963,
+          "ema_slow": 0.5795815217890156,
+          "score": -18.71534121599296
+        },
+        {
+          "date": "2026-08-03T00:00:00",
+          "close": 0.5898382663726807,
+          "ema_fast": 0.5803129317051996,
+          "ema_slow": 0.5799837470668063,
+          "score": -5.323294446402878
+        },
+        {
+          "date": "2026-08-04T00:00:00",
+          "close": 0.5866995453834534,
+          "ema_fast": 0.5809211806269381,
+          "ema_slow": 0.5802471117066749,
+          "score": 10.238528759067991
+        },
+        {
+          "date": "2026-08-05T00:00:00",
+          "close": 0.5876303911209106,
+          "ema_fast": 0.5815601530549355,
+          "ema_slow": 0.5805366520758606,
+          "score": 13.342955427593264
+        },
+        {
+          "date": "2026-08-06T00:00:00",
+          "close": 0.5887513160705566,
+          "ema_fast": 0.5822450257230899,
+          "ema_slow": 0.5808587957619271,
+          "score": 3.8935640342064834
+        },
+        {
+          "date": "2026-08-07T00:00:00",
+          "close": 0.5868303775787354,
+          "ema_fast": 0.582681725899818,
+          "ema_slow": 0.5810929754410177,
+          "score": 5.653419344176303
+        },
+        {
+          "date": "2026-08-10T00:00:00",
+          "close": 0.5887998342514038,
+          "ema_fast": 0.5832644028856834,
+          "ema_slow": 0.5813952051982877,
+          "score": 6.631862498295665
+        },
+        {
+          "date": "2026-08-11T00:00:00",
+          "close": 0.5888206362724304,
+          "ema_fast": 0.5837935679701355,
+          "ema_slow": 0.5816863985737443,
+          "score": 4.8779218033676575
+        },
+        {
+          "date": "2026-08-12T00:00:00",
+          "close": 0.5880000591278076,
+          "ema_fast": 0.584194186175628,
+          "ema_slow": 0.5819339931052762,
+          "score": 2.5423453450289486
+        },
+        {
+          "date": "2026-08-13T00:00:00",
+          "close": 0.5861115455627441,
+          "ema_fast": 0.5843767918315438,
+          "ema_slow": 0.5820978186918436,
+          "score": 8.189962675429712
+        },
+        {
+          "date": "2026-08-14T00:00:00",
+          "close": 0.5854492783546448,
+          "ema_fast": 0.5844789334051724,
+          "ema_slow": 0.5822292484825417,
+          "score": 4.910601966004632
+        },
+        {
+          "date": "2026-08-17T00:00:00",
+          "close": 0.5890911817550659,
+          "ema_fast": 0.5849181951527813,
+          "ema_slow": 0.5824983439049936,
+          "score": 6.487146847754362
+        },
+        {
+          "date": "2026-08-18T00:00:00",
+          "close": 0.5905907154083252,
+          "ema_fast": 0.5854584351771188,
+          "ema_slow": 0.582815691807085,
+          "score": 3.8035077026832895
+        },
+        {
+          "date": "2026-08-19T00:00:00",
+          "close": 0.5872901082038879,
+          "ema_fast": 0.5856328802272873,
+          "ema_slow": 0.5829911591167636,
+          "score": 8.748883662666259
+        },
+        {
+          "date": "2026-08-20T00:00:00",
+          "close": 0.5935810208320618,
+          "ema_fast": 0.5863898459991707,
+          "ema_slow": 0.5834064478114812,
+          "score": 14.392608401454535
+        },
+        {
+          "date": "2026-08-21T00:00:00",
+          "close": 0.5954011082649231,
+          "ema_fast": 0.5872480614530519,
+          "ema_slow": 0.5838768266527927,
+          "score": 14.861055598210687
+        },
+        {
+          "date": "2026-08-24T00:00:00",
+          "close": 0.5977500677108765,
+          "ema_fast": 0.5882482525252257,
+          "ema_slow": 0.5844208753217371,
+          "score": 17.034901152007336
+        },
+        {
+          "date": "2026-08-25T00:00:00",
+          "close": 0.5966017842292786,
+          "ema_fast": 0.5890438269732308,
+          "ema_slow": 0.5848985580239937,
+          "score": 22.454938183253038
+        },
+        {
+          "date": "2026-08-26T00:00:00",
+          "close": 0.5976000428199768,
+          "ema_fast": 0.5898587046729209,
+          "ema_slow": 0.5853966554669735,
+          "score": 27.50748571878174
+        },
+        {
+          "date": "2026-08-27T00:00:00",
+          "close": 0.5948415398597717,
+          "ema_fast": 0.590333260405002,
+          "ema_slow": 0.5857670430902205,
+          "score": 21.375704276827847
+        },
+        {
+          "date": "2026-08-28T00:00:00",
+          "close": 0.5954897403717041,
+          "ema_fast": 0.5908243537351642,
+          "ema_slow": 0.5861483253365533,
+          "score": 12.834378150815034
+        },
+        {
+          "date": "2026-08-31T00:00:00",
+          "close": 0.5919997096061707,
+          "ema_fast": 0.5909362923895457,
+          "ema_slow": 0.5863777913863423,
+          "score": -5.00703321916237
+        },
+        {
+          "date": "2026-09-01T00:00:00",
+          "close": 0.5922310948371887,
+          "ema_fast": 0.5910596069083688,
+          "ema_slow": 0.5866073326981401,
+          "score": 3.748933146196629
+        },
+        {
+          "date": "2026-09-02T00:00:00",
+          "close": 0.5895600914955139,
+          "ema_fast": 0.5909167959166682,
+          "ema_slow": 0.5867231271607822,
+          "score": 1.3239272976754322
+        },
+        {
+          "date": "2026-09-03T00:00:00",
+          "close": 0.5851101279258728,
+          "ema_fast": 0.5903637799175449,
+          "ema_slow": 0.586659872288825,
+          "score": 2.852463368828891
+        },
+        {
+          "date": "2026-09-04T00:00:00",
+          "close": 0.5885607600212097,
+          "ema_fast": 0.5901920637369416,
+          "ema_slow": 0.5867344169057813,
+          "score": 1.805170792222417
+        },
+        {
+          "date": "2026-09-07T00:00:00",
+          "close": 0.5882906913757324,
+          "ema_fast": 0.5900109806549216,
+          "ema_slow": 0.586795447277152,
+          "score": 1.9964645840896988
+        },
+        {
+          "date": "2026-09-08T00:00:00",
+          "close": 0.5882802605628967,
+          "ema_fast": 0.5898461501699669,
+          "ema_slow": 0.586853675249142,
+          "score": -1.9680410856191157
+        },
+        {
+          "date": "2026-09-09T00:00:00",
+          "close": 0.585871160030365,
+          "ema_fast": 0.5894675796804809,
+          "ema_slow": 0.5868151452405626,
+          "score": -11.200392359784876
+        },
+        {
+          "date": "2026-09-10T00:00:00",
+          "close": 0.584480881690979,
+          "ema_fast": 0.5889926560624331,
+          "ema_slow": 0.5867236054935201,
+          "score": -28.199104984332926
+        },
+        {
+          "date": "2026-09-11T00:00:00",
+          "close": 0.580561637878418,
+          "ema_fast": 0.5881897019496697,
+          "ema_slow": 0.5864819597046925,
+          "score": -29.56074219471405
+        },
+        {
+          "date": "2026-09-14T00:00:00",
+          "close": 0.5811993479728699,
+          "ema_fast": 0.5875239539518793,
+          "ema_slow": 0.5862747984603073,
+          "score": -31.08507295797002
+        },
+        {
+          "date": "2026-09-15T00:00:00",
+          "close": 0.5778610110282898,
+          "ema_fast": 0.5866036736734422,
+          "ema_slow": 0.5859448460119929,
+          "score": -37.11592733960033
+        },
+        {
+          "date": "2026-09-16T00:00:00",
+          "close": 0.5751291513442993,
+          "ema_fast": 0.5855108620230477,
+          "ema_slow": 0.5855207011230638,
+          "score": -42.9938373002313
+        },
+        {
+          "date": "2026-09-17T00:00:00",
+          "close": 0.5719907283782959,
+          "ema_fast": 0.584223230247357,
+          "ema_slow": 0.5849901139566023,
+          "score": -36.13859864255987
+        },
+        {
+          "date": "2026-09-18T00:00:00",
+          "close": 0.572819709777832,
+          "ema_fast": 0.5831371806788308,
+          "ema_slow": 0.5845128432044936,
+          "score": -42.31005764571281
+        },
+        {
+          "date": "2026-09-21T00:00:00",
+          "close": 0.572300136089325,
+          "ema_fast": 0.582105081194116,
+          "ema_slow": 0.5840339135137026,
+          "score": -35.25140602107979
+        },
+        {
+          "date": "2026-09-22T00:00:00",
+          "close": 0.5711609125137329,
+          "ema_fast": 0.5810627794150318,
+          "ema_slow": 0.5835290899450765,
+          "score": -39.55683398076143
+        },
+        {
+          "date": "2026-09-23T00:00:00",
+          "close": 0.5724491477012634,
+          "ema_fast": 0.58024243353753,
+          "ema_slow": 0.5830945824061035,
+          "score": -50.63873924001595
+        },
+        {
+          "date": "2026-09-24T00:00:00",
+          "close": 0.5674499273300171,
+          "ema_fast": 0.5790240996130049,
+          "ema_slow": 0.5824810665207667,
+          "score": -57.80048567254029
+        },
+        {
+          "date": "2026-09-25T00:00:00",
+          "close": 0.565690815448761,
+          "ema_fast": 0.5777542630259341,
+          "ema_slow": 0.5818226253022567,
+          "score": -55.43923140843346
+        },
+        {
+          "date": "2026-09-28T00:00:00",
+          "close": 0.565140962600708,
+          "ema_fast": 0.5765529963187698,
+          "ema_slow": 0.5811684424512156,
+          "score": -59.1345895316993
+        },
+        {
+          "date": "2026-09-29T00:00:00",
+          "close": 0.5663508176803589,
+          "ema_fast": 0.5755813602579687,
+          "ema_slow": 0.5805873591268683,
+          "score": -59.57939501048618
+        },
+        {
+          "date": "2026-09-30T00:00:00",
+          "close": 0.5640794038772583,
+          "ema_fast": 0.5744859358407581,
+          "ema_slow": 0.5799399883327659,
+          "score": -63.389558241587906
+        },
+        {
+          "date": "2026-10-01T00:00:00",
+          "close": 0.5634787082672119,
+          "ema_fast": 0.5734376284528014,
+          "ema_slow": 0.5792944479380383,
+          "score": -68.76026200794563
+        },
+        {
+          "date": "2026-10-02T00:00:00",
+          "close": 0.560180127620697,
+          "ema_fast": 0.5721750093259343,
+          "ema_slow": 0.578544866749123,
+          "score": -68.61229566921506
+        },
+        {
+          "date": "2026-10-05T00:00:00",
+          "close": 0.5617314577102661,
+          "ema_fast": 0.5711803853625375,
+          "ema_slow": 0.5778855173750502,
+          "score": -66.34662727958795
+        },
+        {
+          "date": "2026-10-06T00:00:00",
+          "close": 0.5598602890968323,
+          "ema_fast": 0.5701022809562798,
+          "ema_slow": 0.5771786456778653,
+          "score": -61.95154723264266
+        },
+        {
+          "date": "2026-10-07T00:00:00",
+          "close": 0.5624012351036072,
+          "ema_fast": 0.5693688480179301,
+          "ema_slow": 0.5765991393808355,
+          "score": -59.03455482297538
+        },
+        {
+          "date": "2026-10-08T00:00:00",
+          "close": 0.5601205229759216,
+          "ema_fast": 0.5684880551567865,
+          "ema_slow": 0.5759529191296625,
+          "score": -55.894069627505566
+        },
+        {
+          "date": "2026-10-09T00:00:00",
+          "close": 0.5604690313339233,
+          "ema_fast": 0.567724338602228,
+          "ema_slow": 0.5753457078435551,
+          "score": -56.12914545801797
+        },
+        {
+          "date": "2026-10-12T00:00:00",
+          "close": 0.5615295767784119,
+          "ema_fast": 0.5671343612856741,
+          "ema_slow": 0.574803898782177,
+          "score": -53.746669065161484
+        },
+        {
+          "date": "2026-10-13T00:00:00",
+          "close": 0.5586901307106018,
+          "ema_fast": 0.5663301488499529,
+          "ema_slow": 0.574171986308782,
+          "score": -50.739177471822885
+        },
+        {
+          "date": "2026-10-14T00:00:00",
+          "close": 0.5614413619041443,
+          "ema_fast": 0.5658645500932092,
+          "ema_slow": 0.573672746136051,
+          "score": -48.505007942579645
+        },
+        {
+          "date": "2026-10-15T00:00:00",
+          "close": 0.561019241809845,
+          "ema_fast": 0.5654030921614603,
+          "ema_slow": 0.5731765302801214,
+          "score": -47.11912667387791
+        },
+        {
+          "date": "2026-10-16T00:00:00",
+          "close": 0.5621293783187866,
+          "ema_fast": 0.5650913098907295,
+          "ema_slow": 0.5727433086345789,
+          "score": -48.382532377108376
+        },
+        {
+          "date": "2026-10-19T00:00:00",
+          "close": 0.5658989548683167,
+          "ema_fast": 0.5651682284600236,
+          "ema_slow": 0.5724749026045295,
+          "score": -51.21387816771314
+        },
+        {
+          "date": "2026-10-20T00:00:00",
+          "close": 0.5665799379348755,
+          "ema_fast": 0.565302676981438,
+          "ema_slow": 0.5722437275194451,
+          "score": -46.269255518760396
+        },
+        {
+          "date": "2026-10-21T00:00:00",
+          "close": 0.5677798390388489,
+          "ema_fast": 0.5655385971773819,
+          "ema_slow": 0.5720686730692256,
+          "score": -36.032290943966565
+        },
+        {
+          "date": "2026-10-22T00:00:00",
+          "close": 0.5704994797706604,
+          "ema_fast": 0.5660110621862656,
+          "ema_slow": 0.5720071360771251,
+          "score": -19.273349721574327
+        },
+        {
+          "date": "2026-10-23T00:00:00",
+          "close": 0.5684999823570251,
+          "ema_fast": 0.5662481022025284,
+          "ema_slow": 0.5718696006371211,
+          "score": -24.567392078384955
+        },
+        {
+          "date": "2026-10-26T00:00:00",
+          "close": 0.5701807141304016,
+          "ema_fast": 0.5666226366718496,
+          "ema_slow": 0.5718033697937204,
+          "score": -15.43002109692901
+        },
+        {
+          "date": "2026-10-27T00:00:00",
+          "close": 0.5687990784645081,
+          "ema_fast": 0.566829916842579,
+          "ema_slow": 0.5716855544474768,
+          "score": -13.567526843704254
+        },
+        {
+          "date": "2026-10-28T00:00:00",
+          "close": 0.5680201053619385,
+          "ema_fast": 0.5669432681301371,
+          "ema_slow": 0.5715418113460832,
+          "score": -14.632787464791974
+        },
+        {
+          "date": "2026-10-29T00:00:00",
+          "close": 0.5629014372825623,
+          "ema_fast": 0.5665583318589394,
+          "ema_slow": 0.5712029731475137,
+          "score": -19.617296484343512
+        },
+        {
+          "date": "2026-10-30T00:00:00",
+          "close": 0.5631994009017944,
+          "ema_fast": 0.5662384336725447,
+          "ema_slow": 0.5708891075692503,
+          "score": -22.659741439203465
+        },
+        {
+          "date": "2026-11-02T00:00:00",
+          "close": 0.5624898076057434,
+          "ema_fast": 0.5658814216661827,
+          "ema_slow": 0.5705597232569559,
+          "score": -39.690970418816356
+        },
+        {
+          "date": "2026-11-03T00:00:00",
+          "close": 0.5619101524353027,
+          "ema_fast": 0.5655032055489561,
+          "ema_slow": 0.5702205244012049,
+          "score": -42.83419328967642
+        },
+        {
+          "date": "2026-11-04T00:00:00",
+          "close": 0.5593091249465942,
+          "ema_fast": 0.5649132931106359,
+          "ema_slow": 0.569792626383377,
+          "score": -39.16824421864055
+        },
+        {
+          "date": "2026-11-05T00:00:00",
+          "close": 0.5624392032623291,
+          "ema_fast": 0.5646776655060353,
+          "ema_slow": 0.5695042568492183,
+          "score": -39.17016179746672
+        },
+        {
+          "date": "2026-11-06T00:00:00",
+          "close": 0.5595595240592957,
+          "ema_fast": 0.5641902234634886,
+          "ema_slow": 0.5691142673280449,
+          "score": -43.45330597561243
+        },
+        {
+          "date": "2026-11-09T00:00:00",
+          "close": 0.5558396577835083,
+          "ema_fast": 0.5633949314939667,
+          "ema_slow": 0.5685936944047297,
+          "score": -45.276241988653915
+        },
+        {
+          "date": "2026-11-10T00:00:00",
+          "close": 0.5635104179382324,
+          "ema_fast": 0.5634059302029444,
+          "ema_slow": 0.568394350229573,
+          "score": -42.08005186048961
+        },
+        {
+          "date": "2026-11-11T00:00:00",
+          "close": 0.5606984496116638,
+          "ema_fast": 0.5631480749085367,
+          "ema_slow": 0.5680925502053412,
+          "score": -41.172368960977415
+        },
+        {
+          "date": "2026-11-12T00:00:00",
+          "close": 0.5563777685165405,
+          "ema_fast": 0.5625032838235847,
+          "ema_slow": 0.5676331470018589,
+          "score": -54.32364134483063
+        },
+        {
+          "date": "2026-11-13T00:00:00",
+          "close": 0.5544804930686951,
+          "ema_fast": 0.5617392085135953,
+          "ema_slow": 0.5671173566515387,
+          "score": -56.15043689405027
+        },
+        {
+          "date": "2026-11-16T00:00:00",
+          "close": 0.5528282523155212,
+          "ema_fast": 0.5608905460185406,
+          "ema_slow": 0.5665569996187537,
+          "score": -67.05944704784814
+        },
+        {
+          "date": "2026-11-17T00:00:00",
+          "close": 0.5501003861427307,
+          "ema_fast": 0.5598629117446539,
+          "ema_slow": 0.5659116422275371,
+          "score": -71.51889880306169
+        },
+        {
+          "date": "2026-11-18T00:00:00",
+          "close": 0.5498070120811462,
+          "ema_fast": 0.558905207014796,
+          "ema_slow": 0.5652800881041493,
+          "score": -72.13997017390194
+        },
+        {
+          "date": "2026-11-19T00:00:00",
+          "close": 0.5488564372062683,
+          "ema_fast": 0.5579481813187458,
+          "ema_slow": 0.564636023363056,
+          "score": -76.56454159546347
+        },
+        {
+          "date": "2026-11-20T00:00:00",
+          "close": 0.5481434464454651,
+          "ema_fast": 0.5570143970451,
+          "ema_slow": 0.5639892556407975,
+          "score": -71.82624455325285
+        },
+        {
+          "date": "2026-11-23T00:00:00",
+          "close": 0.5476211309432983,
+          "ema_fast": 0.5561198002734999,
+          "ema_slow": 0.5633473683977583,
+          "score": -70.78453734177545
+        },
+        {
+          "date": "2026-11-24T00:00:00",
+          "close": 0.5450512170791626,
+          "ema_fast": 0.5550656494930869,
+          "ema_slow": 0.5626298722676173,
+          "score": -72.27540469159283
+        },
+        {
+          "date": "2026-11-25T00:00:00",
+          "close": 0.5477411150932312,
+          "ema_fast": 0.5543680747883388,
+          "ema_slow": 0.5620459994372493,
+          "score": -64.96076870713802
+        },
+        {
+          "date": "2026-11-26T00:00:00",
+          "close": 0.5485523343086243,
+          "ema_fast": 0.5538141947426518,
+          "ema_slow": 0.5615168360988719,
+          "score": -63.78258850918485
+        },
+        {
+          "date": "2026-11-27T00:00:00",
+          "close": 0.5470728874206543,
+          "ema_fast": 0.5531721654738901,
+          "ema_slow": 0.5609504067389418,
+          "score": -67.38983145600906
+        },
+        {
+          "date": "2026-11-30T00:00:00",
+          "close": 0.5462182760238647,
+          "ema_fast": 0.5525098902881734,
+          "ema_slow": 0.5603726761226643,
+          "score": -59.76108330834181
+        },
+        {
+          "date": "2026-12-01T00:00:00",
+          "close": 0.5428410172462463,
+          "ema_fast": 0.5515890452365613,
+          "ema_slow": 0.5596851600882949,
+          "score": -66.38178715486656
+        },
+        {
+          "date": "2026-12-02T00:00:00",
+          "close": 0.5414976477622986,
+          "ema_fast": 0.550627959762822,
+          "ema_slow": 0.5589719243108049,
+          "score": -71.37371145319179
+        },
+        {
+          "date": "2026-12-03T00:00:00",
+          "close": 0.5430915951728821,
+          "ema_fast": 0.5499102107542563,
+          "ema_slow": 0.5583491663053962,
+          "score": -60.15710392168423
+        },
+        {
+          "date": "2026-12-04T00:00:00",
+          "close": 0.5389295816421509,
+          "ema_fast": 0.5488644365531034,
+          "ema_slow": 0.5575876139656611,
+          "score": -64.04240870338211
+        },
+        {
+          "date": "2026-12-07T00:00:00",
+          "close": 0.5378484129905701,
+          "ema_fast": 0.5478152914519098,
+          "ema_slow": 0.5568135276529125,
+          "score": -70.69155124634278
+        },
+        {
+          "date": "2026-12-08T00:00:00",
+          "close": 0.5399422645568848,
+          "ema_fast": 0.5470654793666693,
+          "ema_slow": 0.556151909492284,
+          "score": -67.7925571832343
+        },
+        {
+          "date": "2026-12-09T00:00:00",
+          "close": 0.5413218140602112,
+          "ema_fast": 0.5465184636231971,
+          "ema_slow": 0.5555703371223988,
+          "score": -62.34557763742093
+        },
+        {
+          "date": "2026-12-10T00:00:00",
+          "close": 0.5438417792320251,
+          "ema_fast": 0.5462635413002284,
+          "ema_slow": 0.5551103936757175,
+          "score": -57.83558165299591
+        },
+        {
+          "date": "2026-12-11T00:00:00",
+          "close": 0.5349195599555969,
+          "ema_fast": 0.5451831621245492,
+          "ema_slow": 0.5543185962749285,
+          "score": -58.78234018026828
+        },
+        {
+          "date": "2026-12-14T00:00:00",
+          "close": 0.53879314661026,
+          "ema_fast": 0.5445745892184264,
+          "ema_slow": 0.5537097551116081,
+          "score": -53.394487645744846
+        },
+        {
+          "date": "2026-12-15T00:00:00",
+          "close": 0.5349109768867493,
+          "ema_fast": 0.543654245186838,
+          "ema_slow": 0.552972548122398,
+          "score": -54.102018148263646
+        },
+        {
+          "date": "2026-12-16T00:00:00",
+          "close": 0.5360924005508423,
+          "ema_fast": 0.5429340695072193,
+          "ema_slow": 0.5523105815509645,
+          "score": -55.746401551729015
+        },
+        {
+          "date": "2026-12-17T00:00:00",
+          "close": 0.5315812230110168,
+          "ema_fast": 0.5418528460313905,
+          "ema_slow": 0.5514976655297901,
+          "score": -36.587199286287714
+        },
+        {
+          "date": "2026-12-18T00:00:00",
+          "close": 0.5347393751144409,
+          "ema_fast": 0.5411753726107287,
+          "ema_slow": 0.5508404776703646,
+          "score": -19.389271974685283
+        },
+        {
+          "date": "2026-12-21T00:00:00",
+          "close": 0.5358299016952515,
+          "ema_fast": 0.540666280142588,
+          "ema_slow": 0.5502518276321249,
+          "score": -28.32208693419053
+        },
+        {
+          "date": "2026-12-22T00:00:00",
+          "close": 0.5372704267501831,
+          "ema_fast": 0.5403428655337875,
+          "ema_slow": 0.549742753087735,
+          "score": -25.025301916065178
+        },
+        {
+          "date": "2026-12-23T00:00:00",
+          "close": 0.5390021800994873,
+          "ema_fast": 0.5402151812067113,
+          "ema_slow": 0.5493215541470194,
+          "score": -20.844800750929757
+        },
+        {
+          "date": "2026-12-24T00:00:00",
+          "close": 0.5377211570739746,
+          "ema_fast": 0.5399776550988316,
+          "ema_slow": 0.5488666366147432,
+          "score": -20.476788566176644
+        },
+        {
+          "date": "2026-12-28T00:00:00",
+          "close": 0.5390225648880005,
+          "ema_fast": 0.5398866941263715,
+          "ema_slow": 0.5484805945862434,
+          "score": -23.07793698592112
+        },
+        {
+          "date": "2026-12-29T00:00:00",
+          "close": 0.5382218360900879,
+          "ema_fast": 0.539728136218154,
+          "ema_slow": 0.5480782903314922,
+          "score": -26.611603058023018
+        },
+        {
+          "date": "2026-12-30T00:00:00",
+          "close": 0.5362476706504822,
+          "ema_fast": 0.5393966633069471,
+          "ema_slow": 0.5476143444616487,
+          "score": -32.144938227427645
+        },
+        {
+          "date": "2026-12-31T00:00:00",
+          "close": 0.5344164371490479,
+          "ema_fast": 0.5389223560538139,
+          "ema_slow": 0.5470967794689977,
+          "score": -33.01238591063525
+        }
+      ],
+      "events": {
+        "risk": {
+          "level": "Unknown",
+          "next_event": null,
+          "hours": null,
+          "count_24h": 0
+        },
+        "upcoming": []
+      },
+      "news": [
+        {
+          "source": "Federal Reserve",
+          "currency": "USD",
+          "headline": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+          "published_at": "2026-12-30T19:00:00+00:00"
+        },
+        {
+          "source": "Federal Reserve",
+          "currency": "USD",
+          "headline": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+          "published_at": "2026-12-29T19:00:00+00:00"
+        },
+        {
+          "source": "Federal Reserve",
+          "currency": "USD",
+          "headline": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "published_at": "2026-12-21T21:00:00+00:00"
+        },
+        {
+          "source": "Federal Reserve",
+          "currency": "USD",
+          "headline": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+          "published_at": "2026-12-17T20:30:00+00:00"
+        }
+      ],
+      "positioning": {
+        "available": true,
+        "base": {
+          "currency": "NZD",
+          "available": true,
+          "date": "2026-12-28T00:00:00+00:00",
+          "age_days": 3,
+          "leveraged_change": 3298.0,
+          "open_interest_change": 4844.0,
+          "history_observations": 156,
+          "leveraged_net": -16754.0,
+          "asset_manager_net": -40010.0,
+          "percentile_3y": 0.21794871794871795,
+          "zscore_3y": -0.8670560230693565,
+          "crowding": "Balanced",
+          "stale": false,
+          "report": "CFTC Traders in Financial Futures",
+          "speculative_label": "Leveraged funds",
+          "intermediary_label": "Asset managers",
+          "open_interest": 134218.0
+        },
+        "quote": {
+          "currency": "USD",
+          "available": true,
+          "date": "2026-12-28T00:00:00+00:00",
+          "age_days": 3,
+          "leveraged_change": -1008.0,
+          "open_interest_change": -806.0,
+          "history_observations": 156,
+          "leveraged_net": 4885.0,
+          "asset_manager_net": 19223.0,
+          "percentile_3y": 0.8205128205128205,
+          "zscore_3y": 0.7447239699978854,
+          "crowding": "Balanced",
+          "stale": false,
+          "report": "CFTC Traders in Financial Futures",
+          "speculative_label": "Leveraged funds",
+          "intermediary_label": "Asset managers",
+          "open_interest": 49537.0
+        },
+        "relative_percentile": -0.6025641025641025,
+        "warning": "",
+        "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
+        "cadence": "Weekly; positions as of Tuesday, published Friday",
+        "fetched_at": "2026-12-31T02:36:11.935255+00:00",
+        "provider_message": ""
+      },
+      "validation": {
+        "methodology_version": "2-purged",
+        "limitations": [
+          "Macro observations are not release-vintage data; historical results are not fully point-in-time.",
+          "Directional accuracy is not a CFD strategy return after broker costs."
+        ],
+        "walk_forward": {
+          "OOS directional accuracy": 0.5100755667506297,
+          "OOS observations": 794.0
+        },
+        "horizons": [
+          {
+            "Horizon": "1D",
+            "OOS observations": 859,
+            "Evaluation windows": 1316,
+            "Coverage": 0.6527355623100304,
+            "Validation method": "Non-overlapping; training-only majority baseline",
+            "Model accuracy": 0.5075669383003493,
+            "MA accuracy": 0.509895227008149,
+            "Majority baseline": 0.47613504074505236,
+            "Lift vs baseline": 0.031431897555296906
+          },
+          {
+            "Horizon": "5D",
+            "OOS observations": 174,
+            "Evaluation windows": 263,
+            "Coverage": 0.6615969581749049,
+            "Validation method": "Non-overlapping; training-only majority baseline",
+            "Model accuracy": 0.5,
+            "MA accuracy": 0.5172413793103449,
+            "Majority baseline": 0.5229885057471264,
+            "Lift vs baseline": -0.02298850574712641
+          },
+          {
+            "Horizon": "20D",
+            "OOS observations": 41,
+            "Evaluation windows": 65,
+            "Coverage": 0.6307692307692307,
+            "Validation method": "Non-overlapping; training-only majority baseline",
+            "Model accuracy": 0.3902439024390244,
+            "MA accuracy": 0.34146341463414637,
+            "Majority baseline": 0.4634146341463415,
+            "Lift vs baseline": -0.07317073170731708
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "USD/CAD",
+      "base": "USD",
+      "quote": "CAD",
+      "asset_class": "FX",
+      "price": 1.4421499967575073,
+      "live_price": 1.4421499967575073,
+      "live_price_at": "2026-12-31T02:00:00+00:00",
+      "price_basis": "Spot",
+      "price_note": "Yahoo Finance end-of-day market price",
+      "decimals": 5,
+      "score": 24.2,
+      "bias": "Bearish",
+      "confidence": "Low",
+      "probabilities": {
+        "Bullish": 0.3743,
+        "Range/neutral": 0.206,
+        "Bearish": 0.4197
+      },
+      "sample_size": 120,
+      "quality": {
+        "grade": "C",
+        "completeness": 0.75,
+        "last_price": "2026-12-31T00:00:00",
+        "price_age_days": 0,
+        "stale_inputs": [
+          "quote yield"
+        ]
+      },
+      "market": {
+        "yield_spread": 1.3470000000000004,
+        "macro_label": "10Y yield spread",
+        "volatility": 0.04888355018826996,
+        "regime": "Range / transition",
+        "support20": 1.4229999780654907,
+        "resistance20": 1.4480799436569214,
+        "atr20": 0.0034919917583466006,
+        "driver": "WTI crude oil"
+      },
+      "model": {
+        "thesis": "Fed\u2013BoC spread, Canadian growth and oil-linked terms of trade",
+        "price_note": "Yahoo Finance end-of-day market price",
+        "audit": [
+          {
+            "name": "Cross-asset driver",
+            "contribution": 9.484101513280358
+          },
+          {
+            "name": "Trend",
+            "contribution": 8.04837682243779
+          },
+          {
+            "name": "RSI",
+            "contribution": 4.19260365046972
+          },
+          {
+            "name": "Momentum",
+            "contribution": 2.4517695889337103
+          },
+          {
+            "name": "Rate differential",
+            "contribution": 0.0
+          },
+          {
+            "name": "Rate impulse",
+            "contribution": 0.0
+          },
+          {
+            "name": "Policy overlay",
+            "contribution": 0.0
+          }
+        ]
+      },
+      "history": [
         {
           "date": "2026-07-16T00:00:00",
           "close": 1.4037100076675415,
@@ -7257,10 +7250,17 @@
         },
         {
           "date": "2026-12-30T00:00:00",
-          "close": 1.4425599575042725,
-          "ema_fast": 1.4351363522321021,
-          "ema_slow": 1.4267620080807637,
-          "score": 24.809926664343063
+          "close": 1.441100001335144,
+          "ema_fast": 1.4349973087874233,
+          "ema_slow": 1.4267047548976608,
+          "score": 23.209754640008526
+        },
+        {
+          "date": "2026-12-31T00:00:00",
+          "close": 1.4421499967575073,
+          "ema_fast": 1.4356785171655266,
+          "ema_slow": 1.4273104506568706,
+          "score": 24.176851575121578
         }
       ],
       "events": {
@@ -7308,7 +7308,7 @@
           "currency": "USD",
           "available": true,
           "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
+          "age_days": 3,
           "leveraged_change": -1008.0,
           "open_interest_change": -806.0,
           "history_observations": 156,
@@ -7327,7 +7327,7 @@
           "currency": "CAD",
           "available": true,
           "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
+          "age_days": 3,
           "leveraged_change": -5323.0,
           "open_interest_change": 6340.0,
           "history_observations": 156,
@@ -7346,7 +7346,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-30T22:01:49.408603+00:00",
+        "fetched_at": "2026-12-31T02:36:11.935255+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -7356,7 +7356,7 @@
           "Directional accuracy is not a CFD strategy return after broker costs."
         ],
         "walk_forward": {
-          "OOS directional accuracy": 0.5288713910761155,
+          "OOS directional accuracy": 0.5301837270341208,
           "OOS observations": 762.0
         },
         "horizons": [
@@ -7366,32 +7366,32 @@
             "Evaluation windows": 1316,
             "Coverage": 0.5493920972644377,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.5255878284923928,
-            "MA accuracy": 0.5020746887966805,
-            "Majority baseline": 0.4605809128630705,
-            "Lift vs baseline": 0.06500691562932231
+            "Model accuracy": 0.5269709543568465,
+            "MA accuracy": 0.5034578146611342,
+            "Majority baseline": 0.45919778699861685,
+            "Lift vs baseline": 0.06777316735822964
           },
           {
             "Horizon": "5D",
-            "OOS observations": 136,
+            "OOS observations": 149,
             "Evaluation windows": 263,
-            "Coverage": 0.5171102661596958,
+            "Coverage": 0.5665399239543726,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.5073529411764706,
-            "MA accuracy": 0.45588235294117646,
-            "Majority baseline": 0.45588235294117646,
-            "Lift vs baseline": 0.0514705882352941
+            "Model accuracy": 0.4899328859060403,
+            "MA accuracy": 0.4429530201342282,
+            "Majority baseline": 0.4697986577181208,
+            "Lift vs baseline": 0.02013422818791949
           },
           {
             "Horizon": "20D",
-            "OOS observations": 33,
+            "OOS observations": 35,
             "Evaluation windows": 65,
-            "Coverage": 0.5076923076923077,
+            "Coverage": 0.5384615384615384,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.42424242424242425,
-            "MA accuracy": 0.3333333333333333,
-            "Majority baseline": 0.5151515151515151,
-            "Lift vs baseline": -0.09090909090909088
+            "Model accuracy": 0.5142857142857142,
+            "MA accuracy": 0.45714285714285713,
+            "Majority baseline": 0.5428571428571428,
+            "Lift vs baseline": -0.02857142857142858
           }
         ]
       }
@@ -7401,25 +7401,25 @@
       "base": "USD",
       "quote": "JPY",
       "asset_class": "FX",
-      "price": 162.36399841308594,
-      "live_price": 162.36399841308594,
-      "live_price_at": "2026-12-30T22:00:00+00:00",
+      "price": 162.33700561523438,
+      "live_price": 162.3459930419922,
+      "live_price_at": "2026-12-31T02:00:00+00:00",
       "price_basis": "Spot",
       "price_note": "Yahoo Finance end-of-day market price",
       "decimals": 3,
-      "score": 23.1,
+      "score": 20.5,
       "bias": "Bullish",
       "confidence": "Moderate",
       "probabilities": {
-        "Bullish": 0.5256,
-        "Range/neutral": 0.214,
-        "Bearish": 0.2603
+        "Bullish": 0.4941,
+        "Range/neutral": 0.2233,
+        "Bearish": 0.2826
       },
       "sample_size": 120,
       "quality": {
         "grade": "C",
         "completeness": 0.75,
-        "last_price": "2026-12-30T00:00:00",
+        "last_price": "2026-12-31T00:00:00",
         "price_age_days": 0,
         "stale_inputs": [
           "quote yield"
@@ -7428,11 +7428,11 @@
       "market": {
         "yield_spread": 2.43,
         "macro_label": "10Y yield spread",
-        "volatility": 0.03906736947769162,
+        "volatility": 0.03305124613167961,
         "regime": "Range / transition",
         "support20": 160.33200073242188,
-        "resistance20": 162.58299255371094,
-        "atr20": 0.3211494445800803,
+        "resistance20": 162.73599243164062,
+        "atr20": 0.2828483581542991,
         "driver": "VIX risk stress"
       },
       "model": {
@@ -7441,19 +7441,19 @@
         "audit": [
           {
             "name": "Trend",
-            "contribution": 9.423230784316084
+            "contribution": 9.605305160682517
           },
           {
             "name": "RSI",
-            "contribution": 5.7248988567634065
+            "contribution": 5.3748117533929864
           },
           {
             "name": "Cross-asset driver",
-            "contribution": 4.008077165059575
+            "contribution": 3.12942058271352
           },
           {
             "name": "Momentum",
-            "contribution": 3.9695506456536003
+            "contribution": 2.3890583925856634
           },
           {
             "name": "Rate differential",
@@ -7470,13 +7470,6 @@
         ]
       },
       "history": [
-        {
-          "date": "2026-07-15T00:00:00",
-          "close": 162.18699645996094,
-          "ema_fast": 161.7449750225672,
-          "ema_slow": 160.6761016319382,
-          "score": -2.807828979964712
-        },
         {
           "date": "2026-07-16T00:00:00",
           "close": 162.07200622558594,
@@ -8305,10 +8298,17 @@
         },
         {
           "date": "2026-12-30T00:00:00",
-          "close": 162.36399841308594,
-          "ema_fast": 161.37057998469427,
-          "ema_slow": 160.2376683535615,
-          "score": 23.125757451792666
+          "close": 162.73599243164062,
+          "ema_fast": 161.4060079864614,
+          "ema_slow": 160.25225635428913,
+          "score": 24.329024150446124
+        },
+        {
+          "date": "2026-12-31T00:00:00",
+          "close": 162.33700561523438,
+          "ema_fast": 161.4946744272969,
+          "ema_slow": 160.33401122726738,
+          "score": 20.49859588937469
         }
       ],
       "events": {
@@ -8356,7 +8356,7 @@
           "currency": "USD",
           "available": true,
           "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
+          "age_days": 3,
           "leveraged_change": -1008.0,
           "open_interest_change": -806.0,
           "history_observations": 156,
@@ -8375,7 +8375,7 @@
           "currency": "JPY",
           "available": true,
           "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
+          "age_days": 3,
           "leveraged_change": -22379.0,
           "open_interest_change": 648.0,
           "history_observations": 156,
@@ -8394,7 +8394,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-30T22:01:49.408603+00:00",
+        "fetched_at": "2026-12-31T02:36:11.935255+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -8404,42 +8404,42 @@
           "Directional accuracy is not a CFD strategy return after broker costs."
         ],
         "walk_forward": {
-          "OOS directional accuracy": 0.5316946959896507,
-          "OOS observations": 773.0
+          "OOS directional accuracy": 0.5322997416020672,
+          "OOS observations": 774.0
         },
         "horizons": [
           {
             "Horizon": "1D",
-            "OOS observations": 864,
+            "OOS observations": 865,
             "Evaluation windows": 1316,
-            "Coverage": 0.6565349544072948,
+            "Coverage": 0.6572948328267477,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.5324074074074074,
-            "MA accuracy": 0.5300925925925926,
-            "Majority baseline": 0.5590277777777778,
-            "Lift vs baseline": -0.02662037037037035
+            "Model accuracy": 0.5329479768786127,
+            "MA accuracy": 0.530635838150289,
+            "Majority baseline": 0.5595375722543353,
+            "Lift vs baseline": -0.026589595375722586
           },
           {
             "Horizon": "5D",
-            "OOS observations": 170,
+            "OOS observations": 168,
             "Evaluation windows": 263,
-            "Coverage": 0.6463878326996197,
+            "Coverage": 0.6387832699619772,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.5,
-            "MA accuracy": 0.5411764705882353,
-            "Majority baseline": 0.5705882352941176,
-            "Lift vs baseline": -0.07058823529411762
+            "Model accuracy": 0.5476190476190477,
+            "MA accuracy": 0.5833333333333334,
+            "Majority baseline": 0.6130952380952381,
+            "Lift vs baseline": -0.06547619047619047
           },
           {
             "Horizon": "20D",
-            "OOS observations": 39,
+            "OOS observations": 35,
             "Evaluation windows": 65,
-            "Coverage": 0.6,
+            "Coverage": 0.5384615384615384,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.5128205128205128,
-            "MA accuracy": 0.5641025641025641,
-            "Majority baseline": 0.6923076923076923,
-            "Lift vs baseline": -0.17948717948717952
+            "Model accuracy": 0.4857142857142857,
+            "MA accuracy": 0.5428571428571428,
+            "Majority baseline": 0.5714285714285714,
+            "Lift vs baseline": -0.08571428571428569
           }
         ]
       }
@@ -8449,36 +8449,36 @@
       "base": "BTC",
       "quote": "USD",
       "asset_class": "Crypto",
-      "price": 48797.58984375,
-      "live_price": 48797.58984375,
-      "live_price_at": "2026-12-30T22:00:00+00:00",
+      "price": 50792.328125,
+      "live_price": 50792.91015625,
+      "live_price_at": "2026-12-31T02:00:00+00:00",
       "price_basis": "Composite",
       "price_note": "Yahoo Finance BTC-USD composite; individual exchange prices can differ.",
       "decimals": 2,
-      "score": -12.9,
+      "score": -2.4,
       "bias": "Bullish",
       "confidence": "Moderate",
       "probabilities": {
-        "Bullish": 0.4235,
-        "Range/neutral": 0.2083,
-        "Bearish": 0.3682
+        "Bullish": 0.4299,
+        "Range/neutral": 0.2738,
+        "Bearish": 0.2963
       },
       "sample_size": 120,
       "quality": {
         "grade": "A",
         "completeness": 1.0,
-        "last_price": "2026-12-30T00:00:00",
+        "last_price": "2026-12-31T00:00:00",
         "price_age_days": 0,
         "stale_inputs": []
       },
       "market": {
         "yield_spread": -5.07,
         "macro_label": "US 10Y nominal yield",
-        "volatility": 0.4224999323371113,
+        "volatility": 0.463884758129289,
         "regime": "High volatility",
         "support20": 43988.5390625,
-        "resistance20": 49856.12890625,
-        "atr20": 944.4308593750008,
+        "resistance20": 50792.328125,
+        "atr20": 1044.167773437501,
         "driver": "Nasdaq risk proxy"
       },
       "model": {
@@ -8487,11 +8487,11 @@
         "audit": [
           {
             "name": "Trend",
-            "contribution": -32.47999698192171
+            "contribution": -32.47999570786177
           },
           {
             "name": "Momentum",
-            "contribution": 17.383930941800863
+            "contribution": 23.998950735304106
           },
           {
             "name": "Cross-asset driver",
@@ -8499,7 +8499,7 @@
           },
           {
             "name": "Rate differential",
-            "contribution": -5.5369524293820325
+            "contribution": -5.5369524293811025
           },
           {
             "name": "Rate impulse",
@@ -8507,7 +8507,7 @@
           },
           {
             "name": "RSI",
-            "contribution": -2.0919003995553944
+            "contribution": 1.7292872289020125
           },
           {
             "name": "Policy overlay",
@@ -8521,196 +8521,196 @@
           "close": 77300.4765625,
           "ema_fast": 74628.86303922685,
           "ema_slow": 70263.201603174,
-          "score": 48.30673443150731
+          "score": 48.306734431508474
         },
         {
           "date": "2026-09-03T00:00:00",
           "close": 81271.7421875,
           "ema_fast": 75261.51819620526,
           "ema_slow": 70694.90907706915,
-          "score": 54.57875193326081
+          "score": 54.57875193326205
         },
         {
           "date": "2026-09-04T00:00:00",
           "close": 79671.96875,
           "ema_fast": 75681.56110609048,
           "ema_slow": 71046.95063287036,
-          "score": 52.61207721306192
+          "score": 52.612077213063124
         },
         {
           "date": "2026-09-05T00:00:00",
           "close": 79823.8671875,
           "ema_fast": 76076.06644717709,
           "ema_slow": 71391.14343893426,
-          "score": 52.72473358565672
+          "score": 52.72473358565793
         },
         {
           "date": "2026-09-06T00:00:00",
           "close": 80350.046875,
           "ema_fast": 76483.11220220785,
           "ema_slow": 71742.47298544664,
-          "score": 54.33876059525664
+          "score": 54.33876059525785
         },
         {
           "date": "2026-09-07T00:00:00",
           "close": 79115.8515625,
           "ema_fast": 76733.84928414044,
           "ema_slow": 72031.62508650757,
-          "score": 56.1219085582409
+          "score": 56.12190855824212
         },
         {
           "date": "2026-09-08T00:00:00",
           "close": 78438.578125,
           "ema_fast": 76896.20441184135,
           "ema_slow": 72282.87814684061,
-          "score": 52.328401617269996
+          "score": 52.328401617271155
         },
         {
           "date": "2026-09-09T00:00:00",
           "close": 78259.5234375,
           "ema_fast": 77026.04431904692,
           "ema_slow": 72517.25639353314,
-          "score": 48.61327918764761
+          "score": 48.61327918764888
         },
         {
           "date": "2026-09-10T00:00:00",
           "close": 76568.125,
           "ema_fast": 76982.43295532817,
           "ema_slow": 72676.11398594361,
-          "score": 7.230866597120912
+          "score": 7.230866597121736
         },
         {
           "date": "2026-09-11T00:00:00",
           "close": 77173.796875,
           "ema_fast": 77000.65809053501,
           "ema_slow": 72852.49370708308,
-          "score": 21.706516396877877
+          "score": 21.70651639687868
         },
         {
           "date": "2026-09-12T00:00:00",
           "close": 77270.46875,
           "ema_fast": 77026.3543438174,
           "ema_slow": 73025.74763033472,
-          "score": 18.123990481644412
+          "score": 18.12399048164523
         },
         {
           "date": "2026-09-13T00:00:00",
           "close": 76838.15625,
           "ema_fast": 77008.4307158348,
           "ema_slow": 73175.25385071375,
-          "score": 8.705405958478439
+          "score": 8.705405958479263
         },
         {
           "date": "2026-09-14T00:00:00",
           "close": 78163.3828125,
           "ema_fast": 77118.42615361242,
           "ema_slow": 73370.86675117596,
-          "score": 18.188449008255827
+          "score": 18.188449008256633
         },
         {
           "date": "2026-09-15T00:00:00",
           "close": 75612.5078125,
           "ema_fast": 76975.00535922077,
           "ema_slow": 73458.77424377689,
-          "score": -4.677743409087396
+          "score": -4.677743409086666
         },
         {
           "date": "2026-09-16T00:00:00",
           "close": 76150.3203125,
           "ema_fast": 76896.46392619974,
           "ema_slow": 73564.32507000133,
-          "score": -8.123707498423219
+          "score": -8.123707498422505
         },
         {
           "date": "2026-09-17T00:00:00",
           "close": 76403.7734375,
           "ema_fast": 76849.54102251405,
           "ema_slow": 73675.67598637383,
-          "score": 9.069661806815521
+          "score": 9.069661806816448
         },
         {
           "date": "2026-09-18T00:00:00",
           "close": 80901.4609375,
           "ema_fast": 77235.43815727462,
           "ema_slow": 73959.04010210426,
-          "score": 39.57041522120929
+          "score": 39.57041522121002
         },
         {
           "date": "2026-09-19T00:00:00",
           "close": 81233.6796875,
           "ema_fast": 77616.22306491515,
           "ema_slow": 74244.32008584528,
-          "score": 43.312569326740146
+          "score": 43.312569326740885
         },
         {
           "date": "2026-09-20T00:00:00",
           "close": 81142.609375,
           "ema_fast": 77952.06938016132,
           "ema_slow": 74514.84123443958,
-          "score": 39.92466544709538
+          "score": 39.92466544709614
         },
         {
           "date": "2026-09-21T00:00:00",
           "close": 86602.9140625,
           "ema_fast": 78775.95934990786,
           "ema_slow": 74988.88330612822,
-          "score": 60.20973669372236
+          "score": 60.20973669372326
         },
         {
           "date": "2026-09-22T00:00:00",
           "close": 86172.28125,
           "ema_fast": 79480.37095944045,
           "ema_slow": 75427.4479313781,
-          "score": 59.95720991611351
+          "score": 59.957209916114415
         },
         {
           "date": "2026-09-23T00:00:00",
           "close": 84383.0078125,
           "ema_fast": 79947.28875496992,
           "ema_slow": 75778.64635808876,
-          "score": 42.552364556362235
+          "score": 42.552364556362775
         },
         {
           "date": "2026-09-24T00:00:00",
           "close": 84379.0625,
           "ema_fast": 80369.36244497278,
           "ema_slow": 76115.9175793402,
-          "score": 47.349789897463026
+          "score": 47.34978989746345
         },
         {
           "date": "2026-09-25T00:00:00",
           "close": 84034.921875,
           "ema_fast": 80718.46334307062,
           "ema_slow": 76426.46676740529,
-          "score": 46.91382184437003
+          "score": 46.91382184437048
         },
         {
           "date": "2026-09-26T00:00:00",
           "close": 84406.453125,
           "ema_fast": 81069.70046515913,
           "ema_slow": 76739.40740887959,
-          "score": 46.70298601853964
+          "score": 46.70298601854011
         },
         {
           "date": "2026-09-27T00:00:00",
           "close": 84458.0859375,
           "ema_fast": 81392.40384347731,
           "ema_slow": 77042.10068451177,
-          "score": 49.551586460729105
+          "score": 49.55158646072958
         },
         {
           "date": "2026-09-28T00:00:00",
           "close": 83502.609375,
           "ema_fast": 81593.37579886042,
           "ema_slow": 77295.4539664917,
-          "score": 46.11463831945476
+          "score": 46.11463831945514
         },
         {
           "date": "2026-09-29T00:00:00",
           "close": 83622.4296875,
           "ema_fast": 81786.61902634992,
           "ema_slow": 77543.5706614332,
-          "score": 47.90535203832112
+          "score": 47.90535203832149
         },
         {
           "date": "2026-09-30T00:00:00",
@@ -8724,637 +8724,637 @@
           "close": 84853.1015625,
           "ema_fast": 82230.94352270369,
           "ema_slow": 78056.67319131146,
-          "score": 52.3763692562654
+          "score": 52.376369256265804
         },
         {
           "date": "2026-10-02T00:00:00",
           "close": 84497.2109375,
           "ema_fast": 82446.77851458905,
           "ema_slow": 78309.24329900515,
-          "score": 53.48414163150206
+          "score": 53.48414163150243
         },
         {
           "date": "2026-10-03T00:00:00",
           "close": 84763.578125,
           "ema_fast": 82667.42609653294,
           "ema_slow": 78562.35446865202,
-          "score": 54.14260373590162
+          "score": 54.142603735902
         },
         {
           "date": "2026-10-04T00:00:00",
           "close": 86480.3046875,
           "ema_fast": 83030.55739091076,
           "ema_slow": 78872.86232037155,
-          "score": 56.592257961740984
+          "score": 56.59225796174137
         },
         {
           "date": "2026-10-05T00:00:00",
           "close": 85786.59375,
           "ema_fast": 83293.03704415736,
           "ema_slow": 79143.98904310209,
-          "score": 59.15585670627024
+          "score": 59.1558567062706
         },
         {
           "date": "2026-10-06T00:00:00",
           "close": 85557.5625,
           "ema_fast": 83508.70613519,
           "ema_slow": 79395.50172768632,
-          "score": 59.87284292565189
+          "score": 59.87284292565229
         },
         {
           "date": "2026-10-07T00:00:00",
           "close": 83275.9296875,
           "ema_fast": 83486.53694969573,
           "ema_slow": 79547.67537316922,
-          "score": 49.809144504526515
+          "score": 49.80914450452691
         },
         {
           "date": "2026-10-08T00:00:00",
           "close": 81676.3359375,
           "ema_fast": 83314.13685329614,
           "ema_slow": 79631.15225804494,
-          "score": 24.729384894905213
+          "score": 24.7293848949057
         },
         {
           "date": "2026-10-09T00:00:00",
           "close": 82546.3203125,
           "ema_fast": 83241.0114684584,
           "ema_slow": 79745.47257390592,
-          "score": 30.9962989191188
+          "score": 30.996298919119262
         },
         {
           "date": "2026-10-10T00:00:00",
           "close": 82912.2265625,
           "ema_fast": 83209.69862027188,
           "ema_slow": 79869.65900483119,
-          "score": 34.41533319036216
+          "score": 34.41533319036263
         },
         {
           "date": "2026-10-11T00:00:00",
           "close": 83679.46875,
           "ema_fast": 83254.43863262695,
           "ema_slow": 80019.0633085633,
-          "score": 5.392335708770038
+          "score": 5.392335708770513
         },
         {
           "date": "2026-10-12T00:00:00",
           "close": 81762.5625,
           "ema_fast": 83112.35519142437,
           "ema_slow": 80087.43582587455,
-          "score": -5.9323845803877715
+          "score": -5.932384580387297
         },
         {
           "date": "2026-10-13T00:00:00",
           "close": 83095.125,
           "ema_fast": 83110.71422081253,
           "ema_slow": 80205.3844209383,
-          "score": 14.108347981997094
+          "score": 14.108347981997612
         },
         {
           "date": "2026-10-14T00:00:00",
           "close": 81562.4921875,
           "ema_fast": 82963.26450335419,
           "ema_slow": 80258.60433335247,
-          "score": 1.1223252955794507
+          "score": 1.1223252955799925
         },
         {
           "date": "2026-10-15T00:00:00",
           "close": 82141.4609375,
           "ema_fast": 82884.99749708237,
           "ema_slow": 80332.44184724061,
-          "score": 7.852777577370117
+          "score": 7.852777577370776
         },
         {
           "date": "2026-10-16T00:00:00",
           "close": 81500.8046875,
           "ema_fast": 82753.16961045547,
           "ema_slow": 80378.25999783902,
-          "score": -1.2796829168095254
+          "score": -1.279682916808861
         },
         {
           "date": "2026-10-17T00:00:00",
           "close": 81382.1484375,
           "ema_fast": 82622.5961654121,
           "ema_slow": 80417.62817194338,
-          "score": -2.361411164021197
+          "score": -2.361411164020531
         },
         {
           "date": "2026-10-18T00:00:00",
           "close": 82017.6015625,
           "ema_fast": 82564.97763180143,
           "ema_slow": 80480.37222647501,
-          "score": 8.881026712487913
+          "score": 8.881026712488577
         },
         {
           "date": "2026-10-19T00:00:00",
           "close": 81853.5390625,
           "ema_fast": 82497.22157758226,
           "ema_slow": 80534.22190631913,
-          "score": 7.622676355035663
+          "score": 7.622676355036267
         },
         {
           "date": "2026-10-20T00:00:00",
           "close": 82941.0,
           "ema_fast": 82539.48618924108,
           "ema_slow": 80628.60536097328,
-          "score": 17.789895161555492
+          "score": 17.78989516155613
         },
         {
           "date": "2026-10-21T00:00:00",
           "close": 84011.96875,
           "ema_fast": 82679.72262359908,
           "ema_slow": 80761.28627819,
-          "score": 19.77399091539923
+          "score": 19.773990915399857
         },
         {
           "date": "2026-10-22T00:00:00",
           "close": 81311.890625,
           "ema_fast": 82549.45290944679,
           "ema_slow": 80782.87860551589,
-          "score": -0.33027427448883806
+          "score": -0.33027427448808133
         },
         {
           "date": "2026-10-23T00:00:00",
           "close": 81074.1875,
           "ema_fast": 82408.95144188042,
           "ema_slow": 80794.30248373095,
-          "score": -4.122450043425391
+          "score": -4.122450043424644
         },
         {
           "date": "2026-10-24T00:00:00",
           "close": 80790.8359375,
           "ema_fast": 82254.845203368,
           "ema_slow": 80794.1665407415,
-          "score": -9.760341493606145
+          "score": -9.760341493605393
         },
         {
           "date": "2026-10-25T00:00:00",
           "close": 80024.0078125,
           "ema_fast": 82042.3844994758,
           "ema_slow": 80763.96423767321,
-          "score": -13.407776321321073
+          "score": -13.407776321320316
         },
         {
           "date": "2026-10-26T00:00:00",
           "close": 80006.65625,
           "ema_fast": 81848.50561857334,
           "ema_slow": 80734.26588521543,
-          "score": -14.813156037241825
+          "score": -14.813156037241065
         },
         {
           "date": "2026-10-27T00:00:00",
           "close": 80805.078125,
           "ema_fast": 81749.13157156635,
           "ema_slow": 80737.04283579522,
-          "score": -3.613740995108196
+          "score": -3.613740995107425
         },
         {
           "date": "2026-10-28T00:00:00",
           "close": 81267.5859375,
           "ema_fast": 81703.27008260765,
           "ema_slow": 80757.84844762678,
-          "score": 8.018628548530572
+          "score": 8.018628548531314
         },
         {
           "date": "2026-10-29T00:00:00",
           "close": 77775.109375,
           "ema_fast": 81329.15953902598,
           "ema_slow": 80640.87828791593,
-          "score": -21.297150728349983
+          "score": -21.297150728349205
         },
         {
           "date": "2026-10-30T00:00:00",
           "close": 77198.2109375,
           "ema_fast": 80935.73586269016,
           "ema_slow": 80505.87172515452,
-          "score": -29.53176662549648
+          "score": -29.531766625495695
         },
         {
           "date": "2026-10-31T00:00:00",
           "close": 77434.75,
           "ema_fast": 80602.30863767205,
           "ema_slow": 80385.43557907004,
-          "score": -34.69743086653272
+          "score": -34.69743086653193
         },
         {
           "date": "2026-11-01T00:00:00",
           "close": 78248.453125,
           "ema_fast": 80378.13192217947,
           "ema_slow": 80301.6323455771,
-          "score": -32.12099693339343
+          "score": -32.12099693339264
         },
         {
           "date": "2026-11-02T00:00:00",
           "close": 76677.296875,
           "ema_fast": 80025.67144149571,
           "ema_slow": 80159.50154280938,
-          "score": -43.97455035540195
+          "score": -43.97455035540117
         },
         {
           "date": "2026-11-03T00:00:00",
           "close": 77345.046875,
           "ema_fast": 79770.3738637342,
           "ema_slow": 80049.13077152274,
-          "score": -42.7509084321294
+          "score": -42.750908432128575
         },
         {
           "date": "2026-11-04T00:00:00",
           "close": 80405.2890625,
           "ema_fast": 79830.84197790237,
           "ema_slow": 80063.09776332579,
-          "score": -24.835043342866154
+          "score": -24.835043342865365
         },
         {
           "date": "2026-11-05T00:00:00",
           "close": 75942.125,
           "ema_fast": 79460.4879800069,
           "ema_slow": 79901.4909882934,
-          "score": -48.38192961844726
+          "score": -48.381929618446534
         },
         {
           "date": "2026-11-06T00:00:00",
           "close": 75746.9296875,
           "ema_fast": 79106.81576167291,
           "ema_slow": 79738.56701571327,
-          "score": -52.26980751148366
+          "score": -52.2698075114829
         },
         {
           "date": "2026-11-07T00:00:00",
           "close": 75747.578125,
           "ema_fast": 78786.88836770406,
           "ema_slow": 79582.05764745,
-          "score": -55.54699552765515
+          "score": -55.54699552765438
         },
         {
           "date": "2026-11-08T00:00:00",
           "close": 74584.6484375,
           "ema_fast": 78386.67504101795,
           "ema_slow": 79386.08081568725,
-          "score": -68.73783244085212
+          "score": -68.73783244085135
         },
         {
           "date": "2026-11-09T00:00:00",
           "close": 75223.1484375,
           "ema_fast": 78085.38679306387,
           "ema_slow": 79222.82856556227,
-          "score": -68.24246637488551
+          "score": -68.2424663748847
         },
         {
           "date": "2026-11-10T00:00:00",
           "close": 73720.1171875,
           "ema_fast": 77669.64683062922,
           "ema_slow": 79007.03596250102,
-          "score": -76.49701930109485
+          "score": -76.49701930109396
         },
         {
           "date": "2026-11-11T00:00:00",
           "close": 73964.46875,
           "ema_fast": 77316.77272771216,
           "ema_slow": 78809.28822867745,
-          "score": -74.25219432902468
+          "score": -74.25219432902378
         },
         {
           "date": "2026-11-12T00:00:00",
           "close": 71342.96875,
           "ema_fast": 76747.83901554909,
           "ema_slow": 78516.49138637638,
-          "score": -80.76722958974653
+          "score": -80.7672295897457
         },
         {
           "date": "2026-11-13T00:00:00",
           "close": 68249.2734375,
           "ema_fast": 75938.45181763967,
           "ema_slow": 78113.85538838123,
-          "score": -85.21348223194539
+          "score": -85.21348223194462
         },
         {
           "date": "2026-11-14T00:00:00",
           "close": 64128.05078125,
           "ema_fast": 74813.65171893589,
           "ema_slow": 77565.39246261137,
-          "score": -85.95576842079511
+          "score": -85.95576842079446
         },
         {
           "date": "2026-11-15T00:00:00",
           "close": 65305.0625,
           "ema_fast": 73908.07179332295,
           "ema_slow": 77084.59520917563,
-          "score": -87.04860121072832
+          "score": -87.04860121072767
         },
         {
           "date": "2026-11-16T00:00:00",
           "close": 64855.84375,
           "ema_fast": 73045.954836816,
           "ema_slow": 76605.03632842365,
-          "score": -90.67491277762845
+          "score": -90.67491277762775
         },
         {
           "date": "2026-11-17T00:00:00",
           "close": 64893.9453125,
           "ema_fast": 72269.57297735734,
           "ema_slow": 76145.77785721097,
-          "score": -89.95299695497116
+          "score": -89.95299695497043
         },
         {
           "date": "2026-11-18T00:00:00",
           "close": 62987.265625,
           "ema_fast": 71385.54370570426,
           "ema_slow": 75629.75776967329,
-          "score": -89.01061627440191
+          "score": -89.01061627440117
         },
         {
           "date": "2026-11-19T00:00:00",
           "close": 61901.8203125,
           "ema_fast": 70482.33195397051,
           "ema_slow": 75091.4072811567,
-          "score": -88.27314370211572
+          "score": -88.27314370211496
         },
         {
           "date": "2026-11-20T00:00:00",
           "close": 58798.98046875,
           "ema_fast": 69369.63181252094,
           "ema_slow": 74452.48858263095,
-          "score": -88.35972920912856
+          "score": -88.35972920912785
         },
         {
           "date": "2026-11-21T00:00:00",
           "close": 60094.08984375,
           "ema_fast": 68486.24686311418,
           "ema_slow": 73889.41412228267,
-          "score": -88.02174050181988
+          "score": -88.02174050181917
         },
         {
           "date": "2026-11-22T00:00:00",
           "close": 61161.91015625,
           "ema_fast": 67788.69098626997,
           "ema_slow": 73390.29631969317,
-          "score": -87.6235818864674
+          "score": -87.6235818864667
         },
         {
           "date": "2026-11-23T00:00:00",
           "close": 61210.984375,
           "ema_fast": 67162.24273757759,
           "ema_slow": 72912.67624343069,
-          "score": -82.47978171354457
+          "score": -82.47978171354384
         },
         {
           "date": "2026-11-24T00:00:00",
           "close": 59747.765625,
           "ema_fast": 66456.10206018924,
           "ema_slow": 72396.40523878635,
-          "score": -86.04355809245648
+          "score": -86.04355809245578
         },
         {
           "date": "2026-11-25T00:00:00",
           "close": 60378.19921875,
           "ema_fast": 65877.25417052835,
           "ema_slow": 71925.10304192218,
-          "score": -77.71740584318725
+          "score": -77.71740584318657
         },
         {
           "date": "2026-11-26T00:00:00",
           "close": 60494.7109375,
           "ema_fast": 65364.63100547803,
           "ema_slow": 71476.85237116052,
-          "score": -78.66711020989219
+          "score": -78.66711020989149
         },
         {
           "date": "2026-11-27T00:00:00",
           "close": 59866.37109375,
           "ema_fast": 64840.98720436108,
           "ema_slow": 71021.53937988952,
-          "score": -78.92629774206709
+          "score": -78.9262977420662
         },
         {
           "date": "2026-11-28T00:00:00",
           "close": 59321.421875,
           "ema_fast": 64315.3143158505,
           "ema_slow": 70562.71124244288,
-          "score": -79.01139472552399
+          "score": -79.01139472552308
         },
         {
           "date": "2026-11-29T00:00:00",
           "close": 59959.484375,
           "ema_fast": 63900.47336910283,
           "ema_slow": 70146.89842411179,
-          "score": -82.01514056936837
+          "score": -82.01514056936747
         },
         {
           "date": "2026-11-30T00:00:00",
           "close": 59535.66015625,
           "ema_fast": 63484.77687264066,
           "ema_slow": 69730.77143321524,
-          "score": -76.89868994511978
+          "score": -76.89868994511892
         },
         {
           "date": "2026-12-01T00:00:00",
           "close": 59621.58203125,
           "ema_fast": 63116.85355441297,
           "ema_slow": 69334.33263313818,
-          "score": -81.68020799914488
+          "score": -81.68020799914393
         },
         {
           "date": "2026-12-02T00:00:00",
           "close": 58867.9921875,
           "ema_fast": 62712.20009089745,
           "ema_slow": 68923.88790977983,
-          "score": -79.98991360120169
+          "score": -79.98991360120075
         },
         {
           "date": "2026-12-03T00:00:00",
           "close": 52760.890625,
           "ema_fast": 61764.45633224055,
           "ema_slow": 68290.04487900416,
-          "score": -77.98385489483147
+          "score": -77.9838548948307
         },
         {
           "date": "2026-12-04T00:00:00",
           "close": 45358.2890625,
           "ema_fast": 60201.96421131288,
           "ema_slow": 67390.76033718046,
-          "score": -80.71180359407938
+          "score": -80.71180359407859
         },
         {
           "date": "2026-12-05T00:00:00",
           "close": 43018.3359375,
           "ema_fast": 58565.42818523546,
           "ema_slow": 66434.97898817339,
-          "score": -80.73569748891158
+          "score": -80.7356974889108
         },
         {
           "date": "2026-12-06T00:00:00",
           "close": 46408.94921875,
           "ema_fast": 57407.668283665414,
           "ema_slow": 65649.64448741169,
-          "score": -76.14738740407675
+          "score": -76.14738740407596
         },
         {
           "date": "2026-12-07T00:00:00",
           "close": 47403.43359375,
           "ema_fast": 56454.88402748299,
           "ema_slow": 64934.1068053073,
-          "score": -77.78892077503869
+          "score": -77.78892077503791
         },
         {
           "date": "2026-12-08T00:00:00",
           "close": 47297.51953125,
           "ema_fast": 55582.7540754608,
           "ema_slow": 64242.475931814864,
-          "score": -77.41998818413781
+          "score": -77.41998818413703
         },
         {
           "date": "2026-12-09T00:00:00",
           "close": 50420.12890625,
           "ema_fast": 55091.07548791691,
           "ema_slow": 63700.42310728291,
-          "score": -68.23160781592276
+          "score": -68.23160781592208
         },
         {
           "date": "2026-12-10T00:00:00",
           "close": 46876.62890625,
           "ema_fast": 54308.74724204387,
           "ema_slow": 63040.666471948294,
-          "score": -65.97652801326893
+          "score": -65.97652801326824
         },
         {
           "date": "2026-12-11T00:00:00",
           "close": 46930.4453125,
           "ema_fast": 53606.05182018255,
           "ema_slow": 62408.893093146406,
-          "score": -62.06713863761707
+          "score": -62.06713863761649
         },
         {
           "date": "2026-12-12T00:00:00",
           "close": 47602.0625,
           "ema_fast": 53034.2433134985,
           "ema_slow": 61828.23306988576,
-          "score": -61.718847355732805
+          "score": -61.71884735573221
         },
         {
           "date": "2026-12-13T00:00:00",
           "close": 47585.7734375,
           "ema_fast": 52515.341420546254,
           "ema_slow": 61269.70524116475,
-          "score": -75.60273587869595
+          "score": -75.60273587869538
         },
         {
           "date": "2026-12-14T00:00:00",
           "close": 45696.640625,
           "ema_fast": 51865.941344779945,
           "ema_slow": 60658.99682484457,
-          "score": -74.94948454039206
+          "score": -74.94948454039155
         },
         {
           "date": "2026-12-15T00:00:00",
           "close": 44234.39453125,
           "ema_fast": 51139.127362538995,
           "ema_slow": 60014.894774115375,
-          "score": -75.90630363618706
+          "score": -75.9063036361866
         },
         {
           "date": "2026-12-16T00:00:00",
           "close": 43988.5390625,
           "ema_fast": 50458.11895301147,
           "ema_slow": 59386.41023640497,
-          "score": -74.88085091137866
+          "score": -74.88085091137802
         },
         {
           "date": "2026-12-17T00:00:00",
           "close": 44772.53515625,
           "ema_fast": 49916.634781891335,
           "ema_slow": 58813.31709600674,
-          "score": -71.81092177179512
+          "score": -71.81092177179431
         },
         {
           "date": "2026-12-18T00:00:00",
           "close": 45702.828125,
           "ema_fast": 49515.319862187396,
           "ema_slow": 58299.18027361432,
-          "score": -66.45814797530353
+          "score": -66.45814797530274
         },
         {
           "date": "2026-12-19T00:00:00",
           "close": 47046.83984375,
           "ema_fast": 49280.226527098115,
           "ema_slow": 57857.912021462784,
-          "score": -65.05002047461335
+          "score": -65.05002047461255
         },
         {
           "date": "2026-12-20T00:00:00",
           "close": 46406.328125,
           "ema_fast": 49006.521917374484,
           "ema_slow": 57408.83030003287,
-          "score": -68.86859280672758
+          "score": -68.86859280672678
         },
         {
           "date": "2026-12-21T00:00:00",
           "close": 44984.3203125,
           "ema_fast": 48623.45509786263,
           "ema_slow": 56921.59461424726,
-          "score": -70.5814567836486
+          "score": -70.58145678364775
         },
         {
           "date": "2026-12-22T00:00:00",
           "close": 47983.51953125,
           "ema_fast": 48562.50885342333,
           "ema_slow": 56571.081865894426,
-          "score": -68.02235843239941
+          "score": -68.02235843239856
         },
         {
           "date": "2026-12-23T00:00:00",
           "close": 46998.78515625,
           "ema_fast": 48413.582787025865,
           "ema_slow": 56195.69768120249,
-          "score": -66.63714225808313
+          "score": -66.63714225808226
         },
         {
           "date": "2026-12-24T00:00:00",
           "close": 49187.49609375,
           "ema_fast": 48487.28881623769,
           "ema_slow": 55920.86624640043,
-          "score": -8.300416025746177
+          "score": -8.3004160257453
         },
         {
           "date": "2026-12-25T00:00:00",
           "close": 49856.12890625,
           "ema_fast": 48617.65453909601,
           "ema_slow": 55683.03340953179,
-          "score": -5.28206383101434
+          "score": -5.282063831013459
         },
         {
           "date": "2026-12-26T00:00:00",
           "close": 49297.64453125,
           "ema_fast": 48682.41549072973,
           "ema_slow": 55432.626002540346,
-          "score": -9.801757593690636
+          "score": -9.801757593689745
         },
         {
           "date": "2026-12-27T00:00:00",
           "close": 49236.98828125,
           "ema_fast": 48735.231946969754,
           "ema_slow": 55189.65981739171,
-          "score": -11.922343378657517
+          "score": -11.922343378656622
         },
         {
           "date": "2026-12-28T00:00:00",
           "close": 48965.03125,
           "ema_fast": 48757.117594877396,
           "ema_slow": 54945.55673631752,
-          "score": -15.50842961236954
+          "score": -15.508429612368634
         },
         {
           "date": "2026-12-29T00:00:00",
           "close": 48033.078125,
           "ema_fast": 48688.16145488907,
           "ema_slow": 54674.47914371684,
-          "score": -55.40341408598523
+          "score": -55.40341408598431
         },
         {
-          "date": "2026-12-30T00:00:00",
-          "close": 48797.58984375,
-          "ema_fast": 48698.583206209165,
-          "ema_slow": 54444.01289665932,
-          "score": -12.88117579968947
+          "date": "2026-12-31T00:00:00",
+          "close": 50792.328125,
+          "ema_fast": 48888.55828061393,
+          "ema_slow": 54522.23792729657,
+          "score": -2.4449671036679437
         }
       ],
       "events": {
@@ -9402,7 +9402,7 @@
           "currency": "BTC",
           "available": true,
           "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
+          "age_days": 3,
           "leveraged_change": 428.0,
           "open_interest_change": -1229.0,
           "history_observations": 156,
@@ -9421,7 +9421,7 @@
           "currency": "USD",
           "available": true,
           "date": "2026-12-28T00:00:00+00:00",
-          "age_days": 2,
+          "age_days": 3,
           "leveraged_change": -1008.0,
           "open_interest_change": -806.0,
           "history_observations": 156,
@@ -9440,7 +9440,7 @@
         "warning": "",
         "provider": "CFTC Commitments of Traders (TFF + Disaggregated)",
         "cadence": "Weekly; positions as of Tuesday, published Friday",
-        "fetched_at": "2026-12-30T22:01:49.408603+00:00",
+        "fetched_at": "2026-12-31T02:36:11.935255+00:00",
         "provider_message": ""
       },
       "validation": {
@@ -9450,42 +9450,42 @@
           "Directional accuracy is not a CFD strategy return after broker costs."
         ],
         "walk_forward": {
-          "OOS directional accuracy": 0.49340369393139843,
-          "OOS observations": 1516.0
+          "OOS directional accuracy": 0.49306930693069306,
+          "OOS observations": 1515.0
         },
         "horizons": [
           {
             "Horizon": "1D",
-            "OOS observations": 1710,
-            "Evaluation windows": 2052,
-            "Coverage": 0.8333333333333334,
+            "OOS observations": 1709,
+            "Evaluation windows": 2051,
+            "Coverage": 0.833252072159922,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.49064327485380116,
-            "MA accuracy": 0.49122807017543857,
-            "Majority baseline": 0.4976608187134503,
-            "Lift vs baseline": -0.007017543859649145
+            "Model accuracy": 0.4903452311293154,
+            "MA accuracy": 0.4909303686366296,
+            "Majority baseline": 0.49795201872440026,
+            "Lift vs baseline": -0.007606787595084874
           },
           {
             "Horizon": "5D",
-            "OOS observations": 344,
+            "OOS observations": 348,
             "Evaluation windows": 410,
-            "Coverage": 0.8390243902439024,
+            "Coverage": 0.848780487804878,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.4941860465116279,
-            "MA accuracy": 0.48546511627906974,
-            "Majority baseline": 0.4738372093023256,
-            "Lift vs baseline": 0.020348837209302306
+            "Model accuracy": 0.47701149425287354,
+            "MA accuracy": 0.4827586206896552,
+            "Majority baseline": 0.5057471264367817,
+            "Lift vs baseline": -0.028735632183908122
           },
           {
             "Horizon": "20D",
-            "OOS observations": 85,
+            "OOS observations": 86,
             "Evaluation windows": 102,
-            "Coverage": 0.8333333333333334,
+            "Coverage": 0.8431372549019608,
             "Validation method": "Non-overlapping; training-only majority baseline",
-            "Model accuracy": 0.5058823529411764,
-            "MA accuracy": 0.5058823529411764,
-            "Majority baseline": 0.5411764705882353,
-            "Lift vs baseline": -0.03529411764705881
+            "Model accuracy": 0.5,
+            "MA accuracy": 0.5232558139534884,
+            "Majority baseline": 0.47674418604651164,
+            "Lift vs baseline": 0.023255813953488358
           }
         ]
       }
